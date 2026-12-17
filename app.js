@@ -112,10 +112,22 @@ function getFiltered() {
   });
 }
 
+// 新しい順の並び替えキー。リーニンは品番(AY+区分+年代記号+番号)の年代記号→番号→区分の順。
+// ヨネックスは品番に年が入らないので、発売時期(launch)を使う。
+function newestKey(s) {
+  if (s.brand !== "Li-Ning") return s.launch || "";
+  const m = s.variants[0].code.match(/^AY([A-Z])([A-Z])(\d{3})/);
+  return m ? `${m[2]}${m[3]}${m[1] === "A" ? 3 : m[1] === "Z" ? 2 : 1}` : "";
+}
+
 function sortShoes(list) {
-  const dir = $("sort-select").value === "asc" ? 1 : -1;
-  return list.slice().sort((a, b) =>
-    dir * ((mainPrice(a) ?? 0) - (mainPrice(b) ?? 0)) || a.model.localeCompare(b.model, "ja"));
+  const mode = $("sort-select").value;
+  const byName = (a, b) => a.model.localeCompare(b.model, "ja");
+  if (mode === "new") {
+    return list.slice().sort((a, b) => newestKey(b).localeCompare(newestKey(a)) || byName(a, b));
+  }
+  const dir = mode === "asc" ? 1 : -1;
+  return list.slice().sort((a, b) => dir * ((mainPrice(a) ?? 0) - (mainPrice(b) ?? 0)) || byName(a, b));
 }
 
 /* ---------- list ---------- */

@@ -40,12 +40,14 @@
       </div>
       <select id="size-select" aria-label="サイズ"></select>
       <select id="sort-select" aria-label="並び順">
+        <option value="new">新しい品番順</option>
         <option value="desc">価格が高い順</option>
         <option value="asc">価格が安い順</option>
       </select>
     </div>
     <label class="toggle"><input type="checkbox" id="show-old"> 旧型の在庫限り・2026年カタログ外のモデルも表示する</label>
     <div class="result-line"><span id="result-count"></span><button type="button" id="reset-btn" class="link-btn">条件をリセット</button></div>
+    <p class="hint">「新しい品番順」は、リーニンは品番の年代記号と番号から(推定)、ヨネックスは品番に年が入らないため発売時期の順です(時期を確認できないものは下側)。</p>
     <div id="shoe-grid"></div>
   </section>
 

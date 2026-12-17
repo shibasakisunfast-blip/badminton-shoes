@@ -59,6 +59,7 @@ powershell -ExecutionPolicy Bypass -File .\serve.ps1
 
 - `variants[]`: 型番、足幅、カット、サイズ、色、価格(`price_type` で定価か販売価格かを区別)、重量
 - `features[]`: `features.json` のキー
+- `launch`(ヨネックスのみ): 「新しい品番順」の並び替えキー(`YYYY-MM`。月が不明なら`YYYY`、不明は空欄)。公式APIの掲載日と発売告知などから付けたもので、`y-striderflowj`(本体と同時期とみなす)、`y-cascadedrive3`(海外の出品情報の年)は推定、`y-cascadedrive2` は不明です。リーニンは品番4文字目を年代記号とみなして並べます(推定)
 - `review[]`: `kind`(種類)、`about`、`text`、`source`、`url`。任意で `score`・`count`・`stars`(★5〜★1の割合%)・`good`/`bad`/`fit`(利用者が選んだ特徴と人数)・`sections`(観点ごとの要約)・`voices`(投稿の例の要約。`stars`・`who`・`text`)
 - `similar[]`: 他社モデルの `id` と理由
 - `notes[]`: 未確認や食い違い

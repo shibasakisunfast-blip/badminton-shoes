@@ -528,7 +528,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1WY_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2026-02"
  },
  {
   "id": "y-65z4",
@@ -538,7 +539,7 @@
   "class": "オールラウンド",
   "status": "現行",
   "audience": "一般(ユニ・レディース)",
-  "release": "",
+  "release": "2025年3月上旬(4代目として発表した当時の報道)",
   "upper": "人工皮革",
   "midsole": "合成樹脂",
   "sole": "ゴム底",
@@ -909,9 +910,14 @@
    {
     "label": "ヨネックス公式通販 SHB65Z4S1",
     "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4S1_1/"
+   },
+   {
+    "label": "65Zシリーズ4代目の発売を伝える記事(newscast.jp、2025-02-26)",
+    "url": "https://newscast.jp/smart/news/1623138"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2025-03"
  },
  {
   "id": "y-65zva",
@@ -1116,7 +1122,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZS_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2026-03"
  },
  {
   "id": "y-65anv",
@@ -1235,7 +1242,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHB65ANV_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2026-11"
  },
  {
   "id": "y-aerusz2",
@@ -1634,7 +1642,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2W_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2025-05"
  },
  {
   "id": "y-eclipsionz3",
@@ -2008,7 +2017,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3MD_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2023-03"
  },
  {
   "id": "y-88dial3",
@@ -2324,7 +2334,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3_2/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2024-04"
  },
  {
   "id": "y-cascadedrive3",
@@ -2467,7 +2478,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBCD3_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2025"
  },
  {
   "id": "y-cascadedrive2",
@@ -2672,7 +2684,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBCD2_2/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": ""
  },
  {
   "id": "y-cascadeaccel2",
@@ -2824,7 +2837,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2W_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2026-08"
  },
  {
   "id": "y-cascadeaccel1",
@@ -3127,7 +3141,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1W_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2024-12"
  },
  {
   "id": "y-striderbeat",
@@ -3216,7 +3231,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBSB1_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2024-05"
  },
  {
   "id": "y-striderflow",
@@ -3356,7 +3372,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2025-02"
  },
  {
   "id": "y-striderflowj",
@@ -3454,7 +3471,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1JB_2/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2025-02"
  },
  {
   "id": "y-striderflowk",
@@ -3524,7 +3542,8 @@
     "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1K_1/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "launch": "2025-09"
  },
  {
   "id": "l-ayat001",
