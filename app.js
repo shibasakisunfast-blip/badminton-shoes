@@ -293,6 +293,24 @@ function diffHtml(s, other, why) {
   </div>`;
 }
 
+// bar rows: [label, number][]; max sets the full bar length
+const barRows = (rows, max, unit) => rows.map(([label, n]) => `<div class="bar-row">
+  <span>${esc(label)}</span><span class="bar"><span style="width:${Math.round(n / max * 100)}%"></span></span><span class="num">${n}${unit}</span></div>`).join("");
+
+function scoreHtml(r) {
+  if (!r.score) return "";
+  return `<div class="score"><div><b>${esc(r.score)}</b><span class="muted small"> / 10</span><div class="muted small">${r.count}件の平均</div></div>
+    <div class="stars">${r.stars ? barRows(r.stars.map((v, i) => [`★${5 - i}`, v]), 100, "%") : ""}</div></div>`;
+}
+
+function traitsHtml(r) {
+  const groups = [["good", "好評として選ばれた特徴"], ["bad", "不満として選ばれた特徴"]].filter(([k]) => r[k]?.length);
+  if (!groups.length && !r.fit?.length) return "";
+  const max = Math.max(1, ...groups.flatMap(([k]) => r[k].map(x => x[1])));
+  return groups.map(([k, title]) => `<h5>${title}(人数)</h5><div class="traits ${k}">${barRows(r[k], max, "")}</div>`).join("")
+    + (r.fit?.length ? `<h5>サイズ感として選ばれた特徴</h5><div class="chips">${r.fit.map(([l, n]) => `<span class="tag">${esc(l)} ${n}人</span>`).join("")}</div>` : "");
+}
+
 function reviewHtml(s) {
   if (!s.review.length) {
     return '<p class="muted">このモデルのレビューは見つかりませんでした。</p>';
@@ -300,7 +318,13 @@ function reviewHtml(s) {
   return s.review.map(r => `<div class="review">
     <span class="tag ${r.kind.includes("旧世代") || r.kind.includes("前世代") || r.kind.includes("未確認") ? "warn" : ""}">${esc(r.kind)}</span>
     <div class="small muted">${esc(r.about)}</div>
+    ${scoreHtml(r)}
     <p>${esc(r.text)}</p>
+    ${traitsHtml(r)}
+    ${(r.sections || []).map(([title, items]) => `<h5>${esc(title)}</h5><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`).join("")}
+    ${r.voices?.length ? `<h5>投稿の例(要約)</h5>${r.voices.map(v => `<div class="voice">
+      <div class="small muted">${v.stars ? `<span class="voice-stars" aria-label="5段階で${v.stars}">${"★".repeat(v.stars)}${"☆".repeat(5 - v.stars)}</span> ` : ""}${esc(v.who)}</div>
+      <p>${esc(v.text)}</p></div>`).join("")}` : ""}
     <div class="small">出典: ${link(r.url, r.source)}</div>
   </div>`).join("") + (s.review.some(r => /^(中国|海外)/.test(r.kind))
     ? '<p class="hint">中国・海外の評価は、その地域で売られた製品への感想です。日本で売られている仕様や色と同じとは限りません。原文を日本語で要約しています。</p>' : "");
