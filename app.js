@@ -302,7 +302,8 @@ function reviewHtml(s) {
     <div class="small muted">${esc(r.about)}</div>
     <p>${esc(r.text)}</p>
     <div class="small">出典: ${link(r.url, r.source)}</div>
-  </div>`).join("");
+  </div>`).join("") + (s.review.some(r => /^(中国|海外)/.test(r.kind))
+    ? '<p class="hint">中国・海外の評価は、その地域で売られた製品への感想です。日本で売られている仕様や色と同じとは限りません。原文を日本語で要約しています。</p>' : "");
 }
 
 function openDetail(id) {
