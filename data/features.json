@@ -1,0 +1,492 @@
+{
+ "pc": {
+  "name": "パワークッション",
+  "en": "POWER CUSHION",
+  "brand": "ヨネックス",
+  "category": "衝撃吸収材",
+  "description": "ヨネックス独自の軽量な衝撃吸収材。着地の衝撃を和らげつつ、そのエネルギーを次の一歩に変えるとされています。",
+  "compare": "基本版。「パワークッションプラス」はこれに樹脂と+型の溝を加えて反発を高めた上位版です。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "pcplus": {
+  "name": "パワークッションプラス",
+  "en": "POWER CUSHION +",
+  "brand": "ヨネックス",
+  "category": "衝撃吸収材",
+  "description": "パワークッションに反発性の高い樹脂を加え、格子状の+型の溝を入れた素材。一般的なEVAと比べ衝撃吸収28%・反発62%向上(ヨネックス公表)。",
+  "compare": "無印パワークッションより反発重視。上位〜中上位モデルに、無印と併用して搭載されます。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "graphite": {
+  "name": "グラファイトスロットル",
+  "en": "GRPHT THRTTL",
+  "brand": "ヨネックス",
+  "category": "ミッドソール",
+  "description": "グラファイト(炭素)を使ったサブアクシアGTのミッドソール系技術。衝撃吸収と反発を高め、踏み出しの速さを狙います。",
+  "compare": "リーニンのカーボンプレートと同じく炭素系で反発を足す発想ですが、構造は別物で数値比較はできません。パワーカーボンは主に着地の安定用です。",
+  "basis": "2026年度ヨネックスカタログの技術説明にもとづく要約・公式通販の表示",
+  "source": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+ },
+ "fbf": {
+  "name": "フェザーバウンスフォーム",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "ミッドソール",
+  "description": "軽量素材ハイパーフェザーライトをベースに反発を高めた発泡素材。軽さとクッションを保ちながら推進力を出します。",
+  "compare": "ハイパーフェザーライト(88ダイヤル)より反発寄り。フェザーライトX(エアラス)は反発より軽さが売りです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "flx": {
+  "name": "フェザーライトX",
+  "en": "FEATHERLIGHT X",
+  "brand": "ヨネックス",
+  "category": "ミッドソール",
+  "description": "ヨネックス史上最軽量とされるミッドソール素材。一般的なEVAより約30%軽いと公表されています。",
+  "compare": "軽さ最優先。反発重視のフェザーバウンスフォームや、形を保ちやすいハイパーフェザーライトと性格が違います。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBAZ2M_1/"
+ },
+ "hfl": {
+  "name": "ハイパーフェザーライト",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "ミッドソール",
+  "description": "軽くて変形が少なく、初期の性能が長持ちするとされるミッドソール素材。",
+  "compare": "フェザーライトXより重めの代わりに、へたりにくさを重視した位置づけです。",
+  "basis": "2026年度ヨネックスカタログの技術説明にもとづく要約",
+  "source": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+ },
+ "dsl": {
+  "name": "デュラブルスキンライト",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アッパー素材",
+  "description": "薄くて強度のある表面素材。軽さ・柔軟性・フィット性に優れます。",
+  "compare": "「デュラブルスキン」は保形力と耐摩耗性を重視した素材で、ライトはそれより軽さと柔らかさ寄りです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBAZ2M_1/"
+ },
+ "ds": {
+  "name": "デュラブルスキン",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アッパー素材",
+  "description": "保形力とサポート性を持ち、耐摩耗性・耐熱摩耗性を高めた表面素材。",
+  "compare": "ライト版より丈夫さ重視。引きずりや擦れが多い人向きの性格です。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBCD3_1/"
+ },
+ "powercarbon": {
+  "name": "パワーカーボン",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "安定パーツ",
+  "description": "軽量化しながら着地の安定を高めるカーボン素材のパーツ。",
+  "compare": "土踏まず周りの安定が主な目的。3Dパワーカーボンは立体化して剛性を上げた版です。リーニンの「カーボンプレート」は形状・範囲が機種ごとに異なります。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "pc3d": {
+  "name": "3Dパワーカーボン",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "安定パーツ",
+  "description": "平面のパワーカーボンを立ち上げた立体形状にして剛性を高めたパーツ。",
+  "compare": "通常のパワーカーボンよりねじれに強い設計とされ、エアラスZで軽さと安定を両立させる役割です。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBAZ2M_1/"
+ },
+ "pclite": {
+  "name": "パワーカーボンライト",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "安定パーツ",
+  "description": "軽量で高強度のソリッドEVAとパワーカーボンを組み合わせ、軽さと安定を両立させます。",
+  "compare": "パワーカーボン単体より軽量化を意識した複合パーツです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "drm": {
+  "name": "ダブルラッセルメッシュ",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アッパー素材",
+  "description": "アッパーやソールの一部をメッシュにして通気性を上げる素材。",
+  "compare": "リーニンでこれに近い目的の表記はCOOL SHELLです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "toe": {
+  "name": "トウアシストシェイプ",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "足型・形状",
+  "description": "親指の圧迫感を抑えたつま先形状に、中足部とかかとのサポートを組み合わせ、靴の中のズレを抑えます。",
+  "compare": "エルゴシェイプ(入門機)は指先全体を広く取る形。トウアシストは親指とサポートの両立を狙います。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "ergo": {
+  "name": "エルゴシェイプ",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "足型・形状",
+  "description": "指を圧迫しないように指先の空間を広くした斜め形状(オブリーク)の足型。",
+  "compare": "入門・ジュニアのストライダー系に使われます。締め付けの少なさ重視で、ホールド重視の上位機とは性格が違います。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBSB1_1/"
+ },
+ "bootie": {
+  "name": "インナーブーティー構造",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アッパー構造",
+  "description": "タン(ベロ)と履き口を一体化し、重なりをなくして足との密着度を上げます。",
+  "compare": "一般的な分かれたタンより靴下のような感覚。脱ぎ履きのしやすさは足の甲の高さで好みが分かれます。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "lateral": {
+  "name": "ラテラルシェル",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "安定パーツ",
+  "description": "アッパー外側に付けたTPUシート。踏ん張ったときのパワーロスと横ブレを抑えます。",
+  "compare": "ソール側で支えるパワーカーボンやPROBAR LOCと違い、足の外側の壁を作るパーツです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBELZ3M_1/"
+ },
+ "synchro": {
+  "name": "シンクロフィットインソール",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "中敷き",
+  "description": "中足部〜かかとの側面を高くし、かかと前方を盛り上げて足のズレを抑える中敷き。",
+  "compare": "低反発インソール(カスケードドライブ)はなじみ重視、こちらはズレ防止の形状重視です。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "memory": {
+  "name": "低反発インソール",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "中敷き",
+  "description": "足の形に合わせてなじみ、快適さを高める中敷き。",
+  "compare": "シンクロフィットは形で支える中敷き、低反発は沈み込んでなじむ中敷きです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBCD3_1/"
+ },
+ "round": {
+  "name": "ラウンドソール",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アウトソール",
+  "description": "ソール外周の内側とかかとに丸みを付け、着地と蹴り出しを自然にしてフットワークを滑らかにします。",
+  "compare": "グリップのパターンではなく「形」の工夫です。パターン側の工夫がラディアルブレードソールです。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "radial": {
+  "name": "ラディアルブレードソール",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アウトソール",
+  "description": "変形しやすい形のパターンで、縦・横・斜め方向のグリップを高めたソール。",
+  "compare": "ラウンドソール(形状)と併用されます。リーニンの耐摩耗ゴムTUFF RBは主に「減りにくさ」の技術です。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+ },
+ "semione": {
+  "name": "セミワンピースソール",
+  "en": "",
+  "brand": "ヨネックス",
+  "category": "アウトソール",
+  "description": "踏みつけ部とかかと外側のゴムをつなげて接地面を増やし、外側へのグリップとねじれ剛性を高めます。",
+  "compare": "前後分割ソールより安定寄り。そのぶん屈曲の軽快さとは引き換えになり得ます。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHBELZ3M_1/"
+ },
+ "boa": {
+  "name": "BOA(ダイヤル式フィット)",
+  "en": "BOA Fit System",
+  "brand": "ヨネックス・リーニン",
+  "category": "締め具",
+  "description": "ダイヤルとワイヤーで締め具合を細かく調整する仕組み。着脱が速いのが利点です。",
+  "compare": "ひも式より微調整と脱ぎ履きが楽な一方、部分ごとの締め分けはひものほうが自由です。ジュニアのAYTT040は「Fit go」というダイヤル式です。",
+  "basis": "ヨネックス公式の商品説明にもとづく要約",
+  "source": "https://yonexshop.jp/item/detail/1_1_SHB88D3_1/"
+ },
+ "probar": {
+  "name": "PROBAR LOC",
+  "en": "",
+  "brand": "リーニン",
+  "category": "安定パーツ",
+  "description": "ミッドソールの土踏まず部分に入れ、前足部とかかとをつなぐスタビライザー。アーチを支えて安定性を高めるとされます(表記はPLOBAR LOCの場合も)。",
+  "compare": "ヨネックスのパワーカーボンに近い役割。カーボンプレートと併用する機種もあります。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001495"
+ },
+ "cloud": {
+  "name": "LI-NING CLOUD / CLOUD+",
+  "en": "",
+  "brand": "リーニン",
+  "category": "衝撃吸収材",
+  "description": "衝撃を蓄えて反発に変えるとされるリーニンのクッション素材。CLOUD PLUSは快適性を高めた版と説明されています。",
+  "compare": "販売店の資料の比較表にあるのはCLOUD PLUSで、比重0.18・引張強度2.0MPa・反発率50%。BOOM(0.16・2.0・70%)より反発は控えめで、EVA(0.22・1.6・35%)より軽く弾みます。無印CLOUDやCLOUD+の数値が同じかは確認できていません。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001495",
+  "more": [
+   {
+    "label": "ハシルトン立川店のInstagram投稿(2026年8月)",
+    "url": "https://www.instagram.com/p/DbzwCDkk0ri/"
+   }
+  ]
+ },
+ "bounse": {
+  "name": "BOUNSE+",
+  "en": "",
+  "brand": "リーニン",
+  "category": "ミッドソール",
+  "description": "強度と弾力に優れ、従来のミッドソールより回復が速いとされる素材(BOUNCE+の表記もあり)。",
+  "compare": "CLOUDと組み合わせる例が多い反発系素材。BOOM系との差は公表情報からは詳しく分かりません。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001906"
+ },
+ "lnboom": {
+  "name": "LI-NING BOOM",
+  "en": "",
+  "brand": "リーニン",
+  "category": "ミッドソール",
+  "description": "バスケットシューズにも使われる、軽くて反発と衝撃吸収に優れるとされる発泡素材。",
+  "compare": "販売店の資料の比較表では、比重0.16・引張強度2.0MPa・反発率70%。EVA(0.22・1.6・35%)より軽くてよく弾み、SUPER BOOM(0.11・2.5・72%)より重めです。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトに単体の説明はありません",
+  "source": "https://order.funport.co.jp/view/item/000000001495",
+  "shop_note": "ハシルトン立川店の投稿では、BOOMは柔らかく、つま先側に使うと反発は高くても踏み込んだ後の反応がいまひとつだった、という感想です。",
+  "more": [
+   {
+    "label": "ハシルトン立川店のInstagram投稿(2026年8月)",
+    "url": "https://www.instagram.com/p/DbzwCDkk0ri/"
+   }
+  ]
+ },
+ "superboom": {
+  "name": "SUPER BOOM",
+  "en": "",
+  "brand": "リーニン",
+  "category": "ミッドソール",
+  "description": "BOOM系をさらに軽くしたミッドソール素材。公式サイトは密度0.07g/cm³を下回れる水準、反発と重さの比1200以上、エネルギーリターン89%と公表。販売店が投稿した資料では、従来のBOOMより30〜50%軽く、細かい気泡が均一に並んで硬さのムラが減り、10万回の圧縮後の変形は0.006、3万回の衝撃試験後も反発がほぼ変わらないとされています。",
+  "compare": "販売店の資料の比較表では、比重0.11・反発率72%(BOOMは0.16・70%)。反発率の差は小さく、主な違いは軽さと引張強度です。なお公式サイトの数値(89%など)とは一致せず、測定条件はどちらも書かれていません。10万回圧縮の0.006は、公式サイトではSUPER BOOM CAPSULEの数値として載っています。",
+  "basis": "公式サイトの技術ページと、販売店が投稿した資料にもとづく要約",
+  "source": "https://en.lining.com/pages/lining-tech",
+  "shop_note": "ハシルトン立川店の投稿では、接地感覚がよく足裏の情報が分かりやすいのでフットワーク中の体の制御がしやすい、へたりにくい、という感想です(素材についての感想で、特定モデルのレビューではありません)。",
+  "more": [
+   {
+    "label": "ハシルトン立川店のInstagram投稿(2026年8月)",
+    "url": "https://www.instagram.com/p/DbzwCDkk0ri/"
+   }
+  ]
+ },
+ "boomfiber": {
+  "name": "BOOM FIBER",
+  "en": "",
+  "brand": "リーニン",
+  "category": "アッパー素材",
+  "description": "軽さ・通気性・粘り強さを持つとされる繊維素材。代理店の説明では、AYAV001はアッパー(包み込むフィットと耐久性)、AYAT001はアウトソール(従来素材より26%軽量)に使うとされています。",
+  "compare": "公式サイトの「XTRM-BOOM FIBER」は、このBOOM FIBERに特殊な繊維を足して耐切創性・強度・耐摩耗性を高めた上位版です。名前は似ていますが、ミッドソールの発泡材BOOMとは別物です。",
+  "basis": "公式サイトの技術ページ(XTRM-BOOM FIBERの説明)と、代理店の商品説明にもとづく要約",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "lightfoam": {
+  "name": "LIGHT FOAM",
+  "en": "",
+  "brand": "リーニン",
+  "category": "ミッドソール",
+  "description": "着地の衝撃を和らげるため、柔軟性と反発を高めた軽量発泡材。",
+  "compare": "AYAT001やAYZT005の説明にあります。BOOMとの性能差は公表情報からは分かりません。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001300"
+ },
+ "vajra": {
+  "name": "VAJRA SKIN",
+  "en": "",
+  "brand": "リーニン",
+  "category": "アッパー素材",
+  "description": "アッパーに使うリーニン独自の「ダイヤモンドスキン」素材。耐久性と通気性に優れるとされています。",
+  "compare": "ヨネックスのデュラブルスキン系と同じ表面素材ですが、性能を直接比べられる数値はありません。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001476"
+ },
+ "carbonplate": {
+  "name": "カーボンプレート",
+  "en": "",
+  "brand": "リーニン",
+  "category": "安定・反発パーツ",
+  "description": "ミッドソールに入れる炭素繊維の板。ねじれを抑え、蹴り出しの力を伝えやすくします。大きさや位置は機種ごとに異なります。",
+  "compare": "ヨネックスのパワーカーボンと同じ炭素系ですが、同じ性能とは限りません。硬さが増すぶん、足の力が弱い人には硬く感じることがあります。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001495"
+ },
+ "carboncloth": {
+  "name": "カーボンファイバークロス",
+  "en": "",
+  "brand": "リーニン",
+  "category": "アッパー補強",
+  "description": "炭素繊維の布をアッパーの補強に使うもの。",
+  "compare": "ミッドソールのカーボンプレートとは場所も役割も違います。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001623"
+ },
+ "supercarbon": {
+  "name": "SUPER CARBON",
+  "en": "",
+  "brand": "リーニン",
+  "category": "安定パーツ",
+  "description": "AYAT001の説明にある炭素系の技術。剛性を高めつつ軽くするとされますが、詳しい構造は公表を確認できていません。",
+  "compare": "通常のカーボンプレートとの違いは、公表情報からは分かりません。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001300"
+ },
+ "coolshell": {
+  "name": "COOL SHELL",
+  "en": "",
+  "brand": "リーニン",
+  "category": "アッパー素材",
+  "description": "通気性を保つための生地。蒸れを抑えます。",
+  "compare": "ヨネックスのダブルラッセルメッシュと同じ通気性の役割です。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001300"
+ },
+ "tufftip": {
+  "name": "TUFF TIP",
+  "en": "",
+  "brand": "リーニン",
+  "category": "耐久パーツ",
+  "description": "つま先に耐摩耗性の高い素材を使い、引きずりによる傷みを減らします。",
+  "compare": "TUFF RBはソール(接地面)のゴム、TIPはつま先の補強です。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001495"
+ },
+ "tuffrb": {
+  "name": "TUFF RB",
+  "en": "",
+  "brand": "リーニン",
+  "category": "アウトソール",
+  "description": "通常のゴムより摩耗に強いアウトソール用ゴム。",
+  "compare": "ヨネックスのラディアルブレードソールはグリップのパターンが主眼で、こちらは減りにくさが主眼です。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001495"
+ },
+ "strikeloc": {
+  "name": "STRIKE LOC",
+  "en": "",
+  "brand": "リーニン",
+  "category": "アウトソール",
+  "description": "グリップを高めるソール技術。従来比でグリップ約21%向上とうたわれています。",
+  "compare": "数値はメーカー側の主張で、比較条件は公表を確認できていません。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001830"
+ },
+ "pebax": {
+  "name": "PEBAX",
+  "en": "",
+  "brand": "リーニン",
+  "category": "支柱素材",
+  "description": "ナイロン系の熱可塑性エラストマー。軽くて反発があり、高級スポーツシューズの支柱などに使われます。AYAU007ではカーボンプレートと組み合わせた支柱です。",
+  "compare": "TPUより軽く反発に優れる素材とされます。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001493"
+ },
+ "rgshape": {
+  "name": "RG-SHAPE",
+  "en": "",
+  "brand": "リーニン",
+  "category": "足型・形状",
+  "description": "親指が長くない足にも合うとされる足型。靴幅は3Eです。",
+  "compare": "ヨネックスのトウアシスト/エルゴシェイプと同じく、つま先の形の工夫です。",
+  "basis": "国内代理店(Funport)・専門店の商品説明にもとづく要約。効果は第三者未検証。公式サイトの技術ページには説明がありません。",
+  "source": "https://order.funport.co.jp/view/item/000000001493"
+ },
+ "fitgo": {
+  "name": "Fit go(ダイヤル)",
+  "en": "",
+  "brand": "リーニン",
+  "category": "締め具",
+  "description": "ジュニア向けのダイヤル式締め具。子どもでも着脱と調整がしやすくなります。",
+  "compare": "BOAとは別の名称の仕組みです。面ファスナー式(AYTV012など)という選択肢もあります。",
+  "basis": "専門店(SUNFAST)の商品説明にもとづく要約。公式サイトの技術ページには説明がありません。",
+  "source": "https://www.sunfast.jp/shopdetail/000000036266/"
+ },
+ "off_capsule": {
+  "name": "SUPER BOOM CAPSULE",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "ミッドソール",
+  "description": "SUPER BOOMをカプセル状に封入した構造。エネルギーリターン最大95%、反応時間3ミリ秒、10万回の圧縮後の永久ひずみ0.006と公表されています。",
+  "compare": "通常のSUPER BOOM(AYAW001に搭載)とは別の見出しで紹介されている構造です。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "off_gboom": {
+  "name": "G-BOOM",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "ミッドソール・アウトソール",
+  "description": "ミッドソールとアウトソールを特殊な工程で溶着・一体成形した構造。反発性能3%、軽量性能7%の向上と公表されています。",
+  "compare": "ゴム底を貼り合わせる一般的な構造と違い、中底と外底を一体にする考え方です。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "off_xtrm": {
+  "name": "XTRM-BOOM FIBER",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "アッパー素材",
+  "description": "BOOM FIBERに特殊な繊維を加えた素材。粘り強さは最大4700N、強度700%、耐摩耗性240%の向上と公表されています。",
+  "compare": "掲載モデルの説明に出てくるのは、土台のBOOM FIBERまでです。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "off_jiang": {
+  "name": "LI-NING JIANG(弜)",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "衝撃吸収構造",
+  "description": "構造と素材の両方で衝撃を吸収して跳ね返す技術。反発27%、衝撃吸収26%、走りの効率3%の向上と公表されています。",
+  "compare": "素材だけで吸収するCLOUDと違い、形状の工夫を組み合わせる点が特徴です。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "off_dual": {
+  "name": "DUAL-STAGE ASSIST CURVES",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "ソール形状",
+  "description": "マラソンの走り方の研究にもとづく2段階の推進構造。走りの効率8.4%向上と公表されています。",
+  "compare": "ランニング向けの発想で、バドミントンの前後左右の動きを想定した説明ではありません。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "off_carboncore": {
+  "name": "CARBON CORE-DRIVE SYSTEM",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "ミッドソール",
+  "description": "カーボンプレートとBOOMを重ねたサンドイッチ構造。バスケットボール用に開発されたもので、垂直跳び3.8%向上などが公表されています。",
+  "compare": "バスケット向けの技術です。バドミントンシューズの「カーボンプレート」と同じものとは限りません。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ },
+ "off_gcu": {
+  "name": "GCU",
+  "en": "",
+  "brand": "リーニン公式(掲載モデルでの搭載は未確認)",
+  "category": "アウトソール",
+  "description": "滑りにくさと減りにくさの両立をうたうアウトソール素材。ランニングで滑りにくさ50%、バスケットで32%、耐摩耗性5倍の向上と公表されています。",
+  "compare": "掲載モデルの説明にあるのはTUFF RB(耐摩耗ゴム)やSTRIKE LOCで、GCUの記載はありません。",
+  "basis": "リーニン公式サイト(英語)の技術ページにもとづく要約。数値はメーカー公表値で、比較条件は書かれていません",
+  "source": "https://en.lining.com/pages/lining-tech"
+ }
+}

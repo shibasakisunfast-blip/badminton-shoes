@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>バドミントンシューズ データベース</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="site-header">
+  <h1>👟 バドミントンシューズ データベース</h1>
+  <p class="subtitle">リーニン・ヨネックスの日本展開モデル <span id="data-summary"></span></p>
+</header>
+
+<main>
+  <section class="panel" id="list-panel">
+    <h2>シューズ一覧</h2>
+    <div class="filters">
+      <input type="search" id="search-input" placeholder="モデル名・品番・機能で検索" aria-label="検索">
+      <div class="filter-dropdown">
+        <button type="button" class="filter-btn" data-filter="brand" data-label="メーカー">メーカー ▾</button>
+        <div class="filter-panel" data-panel="brand"></div>
+      </div>
+      <div class="filter-dropdown">
+        <button type="button" class="filter-btn" data-filter="width" data-label="足幅">足幅 ▾</button>
+        <div class="filter-panel" data-panel="width"></div>
+      </div>
+      <div class="filter-dropdown">
+        <button type="button" class="filter-btn" data-filter="price" data-label="価格">価格 ▾</button>
+        <div class="filter-panel" data-panel="price"></div>
+      </div>
+      <div class="filter-dropdown">
+        <button type="button" class="filter-btn" data-filter="cut" data-label="カット">カット ▾</button>
+        <div class="filter-panel" data-panel="cut"></div>
+      </div>
+      <div class="filter-dropdown">
+        <button type="button" class="filter-btn" data-filter="target" data-label="対象">対象 ▾</button>
+        <div class="filter-panel" data-panel="target"></div>
+      </div>
+      <select id="size-select" aria-label="サイズ"></select>
+      <select id="sort-select" aria-label="並び順">
+        <option value="desc">価格が高い順</option>
+        <option value="asc">価格が安い順</option>
+      </select>
+    </div>
+    <label class="toggle"><input type="checkbox" id="show-old"> 旧型の在庫限り・2026年カタログ外のモデルも表示する</label>
+    <div class="result-line"><span id="result-count"></span><button type="button" id="reset-btn" class="link-btn">条件をリセット</button></div>
+    <div id="shoe-grid"></div>
+  </section>
+
+  <section class="panel">
+    <details id="matrix-details">
+      <summary><h2>価格帯 × メーカー 対応表</h2></summary>
+      <p class="hint">
+        上の絞り込み条件がそのまま反映されます。名前を押すと詳細が開きます。
+        <b>重量はほとんどのモデルで公表されていないため、重量のグラフは作っていません。</b>
+        価格は全モデルにそろう軸ですが、オープン価格の製品は代理店通販の販売価格(*印)です。
+      </p>
+      <div id="price-matrix"></div>
+    </details>
+  </section>
+
+  <section class="panel">
+    <details>
+      <summary><h2>選び方と注意点</h2></summary>
+      <ul class="guide-list">
+        <li><b>足幅</b>: 2E(スリム)・3E(標準)・4E(ワイド)の順に広くなります。ヨネックスのウィメンは女性専用の足型でE表記がありません。リーニンの現行カタログ品は大半が3Eのみです。</li>
+        <li><b>カット</b>: ミッドはくるぶしを包んで足首が安定し、ローは足首を動かしやすくなります。</li>
+        <li><b>リーニンのサイズ感</b>: 投稿によって逆の意見があります。「ヨネックスより少し小さい(0.5cm下げを勧める)」という<a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11264147071" target="_blank" rel="noopener">回答</a>(2022年)もあれば、AYAP009やAYAT005は大きめという<a href="https://review.rakuten.co.jp/review/item/1/258285_10100595/1.1/" target="_blank" rel="noopener">口コミ</a>があります。できれば試し履きをしてください。</li>
+        <li><b>公式戦</b>: リーニンは各モデルの詳細に日本バドミントン協会の審査合格表示を記載しています。ヨネックスの65アニバーサリーは審査合格品ではありません。</li>
+        <li><b>価格</b>: すべて税込です。在庫や値下げは変わるので、購入前に販売店で確認してください。</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="panel">
+    <details>
+      <summary><h2>機能ガイド</h2></summary>
+      <p class="hint">名前を押すと説明と近い機能との違いが表示されます。効果の数値はメーカー公表値で、第三者の検証ではありません。リーニンは<a href="https://en.lining.com/pages/lining-tech" target="_blank" rel="noopener">公式サイトの技術ページ</a>を参照し、そこに説明がないものは国内の代理店・専門店の商品説明にもとづいています。</p>
+      <div id="feature-guide"></div>
+    </details>
+  </section>
+
+  <section class="panel">
+    <details>
+      <summary><h2>素材ガイド</h2></summary>
+      <p class="hint">靴は「アッパー(甲)」「ミッドソール(中底)」「アウトソール(接地面)」で素材が分かれます。メーカーによって表記の粒度が違うため、表記だけで性能は比べられません。</p>
+      <div id="material-guide"></div>
+      <div id="midsole-table"></div>
+    </details>
+  </section>
+</main>
+
+<div id="detail-overlay" class="overlay hidden">
+  <div class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <button id="detail-close" class="close-btn" aria-label="閉じる">×</button>
+    <div id="detail-content"></div>
+  </div>
+</div>
+
+<footer>
+  <p>出典は各モデルの詳細内のリンクを参照してください。メーカー非公式の個人用まとめです。</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

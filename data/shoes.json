@@ -1,0 +1,5606 @@
+[
+ {
+  "id": "y-subaxia",
+  "brand": "Yonex",
+  "model": "パワークッション サブアクシアGT",
+  "series": "サブアクシア",
+  "class": "機動力(EXPLOSIVE DRIVE)",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年2月上旬発売予定(2026年度カタログ)",
+  "upper": "合成樹脂",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "ベトナム",
+  "jba": "",
+  "features": [
+   "graphite",
+   "pc",
+   "fbf",
+   "dsl",
+   "drm",
+   "toe",
+   "bootie",
+   "lateral",
+   "synchro",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBSG1M",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ホワイト／レッド",
+     "ダークグレー"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1M_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBSG1L",
+    "label": "",
+    "width": "ウィメン",
+    "cut": "ロー",
+    "sizes": "22〜26 cm",
+    "size_min": 22.0,
+    "size_max": 26.0,
+    "colors": [
+     "ホワイト／レッド",
+     "ライトグレー"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1L_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBSG1W",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ホワイト／レッド",
+     "グレー"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1W_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBSG1MY",
+    "label": "数量限定色",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ペールグリーン"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1MY_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBSG1LY",
+    "label": "数量限定色",
+    "width": "ウィメン",
+    "cut": "ロー",
+    "sizes": "22〜26 cm",
+    "size_min": 22.0,
+    "size_max": 26.0,
+    "colors": [
+     "グレイッシュグリーン"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1LY_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBSG1WY",
+    "label": "数量限定色",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ダークグリーン"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1WY_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。",
+   "ホワイト/レッドの一部カラーは2027年1月下旬発売予定(公式API)。"
+  ],
+  "review": [
+   {
+    "kind": "海外ユーザーの短い感想(検索結果の抜粋・ページ本文は未確認)",
+    "about": "サブアクシアGT",
+    "text": "着地のクッションがよく、安定していて足に馴染むという少数の投稿があります。件数が少なく、国内のまとまったレビューは見つかりませんでした。",
+    "source": "Badminton Click(豪)",
+    "url": "https://badmintonclick.com.au/products/new-2026-yonex-subaxia-gt-wide-gray-badminton-shoes"
+   },
+   {
+    "kind": "メーカー海外サイトの注意書き(検索結果の抜粋・ページ本文は未確認)",
+    "about": "サブアクシアGT メンズ",
+    "text": "英国公式サイトには、やや小さめの作りという案内があるとのことです。購入前の試し履きをおすすめします。",
+    "source": "Yonex UK",
+    "url": "https://www.yonex.co.uk/products/subaxia-gt-mens"
+   }
+  ],
+  "similar": [
+   {
+    "id": "l-ayau003",
+    "why": "カーボンプレート入りで踏み出しを重視するリーニンの上位ローカット。"
+   },
+   {
+    "id": "l-ayzv001",
+    "why": "価格がほぼ同じ2026年の新作ローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1M_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBSG1M",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1M_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBSG1L",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1L_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBSG1W",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1W_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBSG1MY",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1MY_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBSG1LY",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1LY_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBSG1WY",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSG1WY_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-65z4",
+  "brand": "Yonex",
+  "model": "パワークッション65Z(4代目)",
+  "series": "65Z",
+  "class": "オールラウンド",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "ベトナム",
+  "jba": "",
+  "features": [
+   "pcplus",
+   "pc",
+   "fbf",
+   "powercarbon",
+   "pclite",
+   "drm",
+   "toe",
+   "bootie",
+   "lateral",
+   "synchro",
+   "round",
+   "radial",
+   "semione"
+  ],
+  "variants": [
+   {
+    "code": "SHB65Z4M1",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 19800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/",
+    "note": ""
+   },
+   {
+    "code": "SHB65Z4L1",
+    "label": "",
+    "width": "ウィメン",
+    "cut": "ロー",
+    "sizes": "22〜26 cm",
+    "size_min": 22.0,
+    "size_max": 26.0,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 19800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4L1_1/",
+    "note": ""
+   },
+   {
+    "code": "SHB65Z4W1",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 19800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4W1_1/",
+    "note": ""
+   },
+   {
+    "code": "SHB65Z4S1",
+    "label": "",
+    "width": "2E",
+    "cut": "ロー",
+    "sizes": "20, 21〜29 cm",
+    "size_min": 20.0,
+    "size_max": 29.0,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 19800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4S1_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量・発売日は公表を確認できていません。"
+  ],
+  "review": [
+   {
+    "kind": "旧世代のユーザー口コミ",
+    "about": "パワークッション65Z(初代・廃盤) 6件、2019〜2020年",
+    "text": "履き始めから柔らかく快適で軽く、耐久性の評価も高め。ヨネックスの足型が合えば無難な1足という声がある一方、クッションの厚みに合わせて1サイズ下げた(普段2Eの人)という投稿も。現行の65Z4そのものの感想ではありません。",
+    "source": "バドナビ",
+    "url": "https://badminton-navi.net/shoes/detail/18"
+   },
+   {
+    "kind": "旧世代のユーザー口コミ",
+    "about": "パワークッション65Zワイド(初代・廃盤) 3件、2019〜2022年",
+    "text": "幅が合ってマメができにくくなったという声。重くゴツい感触だが重心は安定するという指摘もあります。",
+    "source": "バドナビ",
+    "url": "https://badminton-navi.net/shoes/detail/19"
+   }
+  ],
+  "similar": [
+   {
+    "id": "l-ayzv001",
+    "why": "同価格帯の主力ローカット(3Eのみ)。"
+   },
+   {
+    "id": "l-ayau003",
+    "why": "渡辺勇大選手使用モデルのオールラウンド上位機。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHB65Z4M1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4M1_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHB65Z4L1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4L1_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHB65Z4W1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4W1_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHB65Z4S1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65Z4S1_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-65zva",
+  "brand": "Yonex",
+  "model": "パワークッション65Z VA(アクセルセンコレクション)",
+  "series": "65Z",
+  "class": "オールラウンド",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "グレイッシュベージュ2026年3月下旬、シルバー/ネイビー2026年10月中旬",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "ベトナム",
+  "jba": "",
+  "features": [
+   "pcplus",
+   "pc",
+   "fbf",
+   "powercarbon",
+   "pclite",
+   "drm",
+   "toe",
+   "bootie",
+   "lateral",
+   "synchro",
+   "round",
+   "radial",
+   "semione"
+  ],
+  "variants": [
+   {
+    "code": "SHBVAZM",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "シルバー／ネイビー",
+     "グレイッシュベージュ"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZM_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBVAZL",
+    "label": "",
+    "width": "ウィメン",
+    "cut": "ロー",
+    "sizes": "22〜26 cm",
+    "size_min": 22.0,
+    "size_max": 26.0,
+    "colors": [
+     "シルバー／ネイビー",
+     "グレイッシュベージュ"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZL_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBVAZW",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "シルバー／ネイビー",
+     "グレイッシュベージュ"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZW_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBVAZS",
+    "label": "",
+    "width": "2E",
+    "cut": "ロー",
+    "sizes": "20, 21〜29 cm",
+    "size_min": 20.0,
+    "size_max": 29.0,
+    "colors": [
+     "シルバー／ネイビー",
+     "グレイッシュベージュ"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZS_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-ayzv001",
+    "why": "同価格帯の主力ローカット(3Eのみ)。"
+   },
+   {
+    "id": "l-ayau003",
+    "why": "選手使用モデル系の上位ローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZM_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBVAZM",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZM_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBVAZL",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZL_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBVAZW",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZW_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBVAZS",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBVAZS_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-65anv",
+  "brand": "Yonex",
+  "model": "パワークッション65アニバーサリー",
+  "series": "65Z",
+  "class": "オールラウンド",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年11月下旬",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "ベトナム",
+  "jba": "日本バドミントン協会審査合格品ではないため、公式戦では着用できません(公式の注記)。",
+  "features": [
+   "pcplus",
+   "pc",
+   "fbf",
+   "powercarbon",
+   "pclite",
+   "drm",
+   "toe",
+   "bootie",
+   "lateral",
+   "synchro",
+   "round",
+   "radial",
+   "semione"
+  ],
+  "variants": [
+   {
+    "code": "SHB65ANV",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ホワイト／ゴールド"
+    ],
+    "price": 19800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65ANV_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "直営店限定の数量限定品です。",
+   "機能は公式通販の表示にもとづきます。重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-ayzv001",
+    "why": "価格が同じで、こちらは協会審査合格品。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65ANV_1/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHB65ANV",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB65ANV_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-aerusz2",
+  "brand": "Yonex",
+  "model": "パワークッション エアラスZ(2代目)",
+  "series": "エアラス",
+  "class": "軽量性(LIGHTWEIGHT)",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "メンズの掲載日は2025年5月(公式API)。追加色は2025年12月",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [
+   "pcplus",
+   "pc",
+   "flx",
+   "dsl",
+   "pc3d",
+   "powercarbon",
+   "drm",
+   "toe",
+   "synchro",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBAZ2M",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31 cm",
+    "size_min": 22.0,
+    "size_max": 31.0,
+    "colors": [
+     "ホワイト／ブルー",
+     "ネイビーブルー",
+     "フラッシュグリーン"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "約240g(26.0cm片足)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2M_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBAZ2L",
+    "label": "",
+    "width": "ウィメン",
+    "cut": "ロー",
+    "sizes": "22〜26 cm",
+    "size_min": 22.0,
+    "size_max": 26.0,
+    "colors": [
+     "ホワイト／オレンジ"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "約215g(23.5cm片足)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2L_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBAZ2W",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31 cm",
+    "size_min": 22.0,
+    "size_max": 31.0,
+    "colors": [
+     "ホワイト／グリーン",
+     "フラッシュグリーン"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "約250g(26.0cm片足)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2W_1/",
+    "note": ""
+   }
+  ],
+  "notes": [],
+  "review": [
+   {
+    "kind": "旧世代のユーザー口コミ",
+    "about": "パワークッションエアラスZ(前世代) 2件、2022・2024年",
+    "text": "とにかく軽いことが一番の評価点。引き換えにクッションは薄めで中敷きを替えた人がいるほか、内側の布が破れた、耐久性は低め、体重をかけて踏み込むタイプには足首の安定感が足りないという指摘があります。Z2そのものの感想ではありません。",
+    "source": "バドナビ",
+    "url": "https://badminton-navi.net/shoes/detail/129"
+   }
+  ],
+  "similar": [
+   {
+    "id": "l-ayzu021",
+    "why": "軽さと反発をうたうリーニンのローカット(重量は非公表)。"
+   },
+   {
+    "id": "l-ayau007",
+    "why": "軽量寄りとされる選手歴代使用モデル(重量は非公表)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2M_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBAZ2M",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2M_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBAZ2L",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2L_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBAZ2W",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBAZ2W_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-eclipsionz3",
+  "brand": "Yonex",
+  "model": "パワークッション エクリプションZ(3代目)",
+  "series": "エクリプション",
+  "class": "安定性(STABILITY)",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2023年3月には発売済み(海外販売店KW Flexの記事)。最新カラーは2026年12月(公式API)",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "ベトナム",
+  "jba": "",
+  "features": [
+   "pcplus",
+   "pc",
+   "fbf",
+   "dsl",
+   "powercarbon",
+   "drm",
+   "toe",
+   "bootie",
+   "lateral",
+   "round",
+   "radial",
+   "semione"
+  ],
+  "variants": [
+   {
+    "code": "SHBELZ3M",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ミッドナイトブラック",
+     "ホワイト／ゴールド"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3M_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBELZ3L",
+    "label": "",
+    "width": "ウィメン",
+    "cut": "ロー",
+    "sizes": "22〜26 cm",
+    "size_min": 22.0,
+    "size_max": 26.0,
+    "colors": [
+     "ミッドナイトブラック",
+     "ホワイト／パープル"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3L_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBELZ3MD",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ミッドナイトブラック",
+     "ライトブルー"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3MD_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。",
+   "ミッドナイトブラックは2026年12月下旬の新色です。"
+  ],
+  "review": [
+   {
+    "kind": "販売店スタッフの感想",
+    "about": "エクリプションZ3(現行世代)",
+    "text": "65Z3と比べて安定感があり、やや硬め。かかと〜足首はしっかりしている一方、前足部が高く感じられ、踏み込んだあとの戻りがやや遅いとの評。横方向の保護重視ならエクリプション、縦のクッション重視なら65Zという勧め方をしています。",
+    "source": "KW Flex(オランダの販売店)",
+    "url": "https://kwflex.nl/en/blogs/nieuwe-artikelen-kw-flex/yonex-eclipsion-z3-and-x3-launch"
+   },
+   {
+    "kind": "旧世代のユーザー口コミ",
+    "about": "パワークッションエクリプションZ(初代・廃盤) 3件、2019〜2020年",
+    "text": "包み込むフィット感。最初は硬めだが次第に馴染むという声の一方、強い動きで足が動くと感じた人や、小さめだと痛いのでサイズを上げたほうがよいという投稿もあります。Z3そのものの感想ではありません。",
+    "source": "バドナビ",
+    "url": "https://badminton-navi.net/shoes/detail/4"
+   }
+  ],
+  "similar": [
+   {
+    "id": "l-ayau003",
+    "why": "PROBAR LOCとカーボンプレートでねじれを抑える構成。"
+   },
+   {
+    "id": "l-ayaq009",
+    "why": "ミッドカットで比べたい場合の候補(サイズは24.5〜26.5のみ)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3M_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBELZ3M",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3M_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBELZ3L",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3L_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBELZ3MD",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBELZ3MD_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-88dial3",
+  "brand": "Yonex",
+  "model": "パワークッション88ダイヤル(3代目)",
+  "series": "88ダイヤル",
+  "class": "オールラウンド",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "現行カラーは2026年8月(公式API)。SUNFASTは2024春夏モデルと表記",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "ベトナム",
+  "jba": "",
+  "features": [
+   "boa",
+   "pcplus",
+   "pc",
+   "hfl",
+   "dsl",
+   "powercarbon",
+   "pclite",
+   "drm",
+   "toe",
+   "bootie",
+   "synchro",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHB88D3",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31 cm",
+    "size_min": 22.0,
+    "size_max": 31.0,
+    "colors": [
+     "ホワイト／イエロー",
+     "ディープグリーン"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "約285g(26.0cm)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3_1/",
+    "note": ""
+   },
+   {
+    "code": "SHB88D3W",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31 cm",
+    "size_min": 22.0,
+    "size_max": 31.0,
+    "colors": [
+     "ネイビー／ホワイト",
+     "ライトベージュ"
+    ],
+    "price": 20900,
+    "price_type": "定価(税込)",
+    "weight": "約290g(26.0cm)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3W_1/",
+    "note": ""
+   },
+   {
+    "code": "SHB88D3",
+    "label": "期間限定の値下げ色",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜25.5 cm",
+    "size_min": 24.0,
+    "size_max": 25.5,
+    "colors": [
+     "ブラック／パープル"
+    ],
+    "price": 13860,
+    "price_type": "期間限定の値下げ価格(税込)",
+    "weight": "約285g(26.0cm)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3_2/",
+    "note": "1月17日までの期間限定販売(公式通販の表示)。",
+    "price_original": 19800
+   }
+  ],
+  "notes": [],
+  "review": [
+   {
+    "kind": "前世代の購入者レビュー",
+    "about": "パワークッション88ダイヤル(SHB88D2) 1件、2024年3月",
+    "text": "ダイヤル式で脱ぎ履きがとても速くて便利という内容。現行の3代目(SHB88D3)の感想は見つかりませんでした。",
+    "source": "SUNFAST",
+    "url": "https://www.sunfast.jp/shopdetail/000000034254/"
+   }
+  ],
+  "similar": [
+   {
+    "id": "l-ayat001",
+    "why": "どちらもBOAダイヤル式。AYAT001はミッドカットで3Eのみ。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHB88D3",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHB88D3W",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3W_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHB88D3",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHB88D3_2/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-cascadedrive3",
+  "brand": "Yonex",
+  "model": "パワークッション カスケードドライブ(3代目)",
+  "series": "カスケード",
+  "class": "オールラウンド",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "ダークレッドは2026年11月下旬(公式API)",
+  "upper": "合成樹脂",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [
+   "pc",
+   "ds",
+   "dsl",
+   "drm",
+   "toe",
+   "bootie",
+   "memory",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBCD3",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ダークレッド",
+     "ピーコックブルー",
+     "ライトベージュ"
+    ],
+    "price": 17050,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCD3_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-ayar033",
+    "why": "海外代表選手が使うローカット。カーボン入りミッドソール。"
+   },
+   {
+    "id": "l-ayzu019",
+    "why": "価格が近い総合型(サイズは21.5〜25.5)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCD3_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBCD3",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCD3_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-cascadedrive2",
+  "brand": "Yonex",
+  "model": "パワークッション カスケードドライブ(2代目)",
+  "series": "カスケード",
+  "class": "オールラウンド",
+  "status": "在庫限り",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [
+   "pc",
+   "ds",
+   "bootie",
+   "memory"
+  ],
+  "variants": [
+   {
+    "code": "SHBCD2",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜23 cm",
+    "size_min": 22.0,
+    "size_max": 23.0,
+    "colors": [
+     "クリアーブルー"
+    ],
+    "price": 10395,
+    "price_type": "期間限定の値下げ価格(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCD2_2/",
+    "note": "期間限定販売。サイズはわずか(22〜23cm)。",
+    "price_original": 14850
+   }
+  ],
+  "notes": [
+   "旧モデルの処分販売です。定価は¥14,850。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-aytr013",
+    "why": "価格が近いローカット。サイズ展開は24.0〜28.5。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCD2_2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBCD2",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCD2_2/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-cascadeaccel2",
+  "brand": "Yonex",
+  "model": "パワークッション カスケードアクセル(2代目)",
+  "series": "カスケード",
+  "class": "オールラウンド",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年8月(公式API)",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [
+   "pc",
+   "dsl",
+   "drm",
+   "toe",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBCA2",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "ブルー"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBCA2MD",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ホワイト／オレンジ"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2MD_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBCA2S",
+    "label": "",
+    "width": "2E",
+    "cut": "ロー",
+    "sizes": "21〜28 cm",
+    "size_min": 21.0,
+    "size_max": 28.0,
+    "colors": [
+     "ホワイト／ライトブルー"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2S_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBCA2W",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜30, 31, 32 cm",
+    "size_min": 22.0,
+    "size_max": 32.0,
+    "colors": [
+     "パープル"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2W_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年度カタログには未掲載の新モデルです。重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-ayaq007",
+    "why": "同価格でミッドカット。"
+   },
+   {
+    "id": "l-ayzq007",
+    "why": "同価格のローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2_1/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBCA2",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBCA2MD",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2MD_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBCA2S",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2S_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBCA2W",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA2W_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-cascadeaccel1",
+  "brand": "Yonex",
+  "model": "パワークッション カスケードアクセル(初代)",
+  "series": "カスケード",
+  "class": "オールラウンド",
+  "status": "旧型併売",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2024年12月(公式API)",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [
+   "pc",
+   "dsl",
+   "drm",
+   "toe",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBCA1",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ホワイト／ネイビー"
+    ],
+    "price": 12100,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBCA1MD",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ホワイト／スカイブルー"
+    ],
+    "price": 12100,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1MD_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBCA1S",
+    "label": "",
+    "width": "2E",
+    "cut": "ロー",
+    "sizes": "21〜28 cm",
+    "size_min": 21.0,
+    "size_max": 28.0,
+    "colors": [
+     "サックス／ホワイト"
+    ],
+    "price": 12100,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1S_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBCA1W",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ブラック／アイスブルー"
+    ],
+    "price": 12100,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1W_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "後継の2代目が出ていますが、公式に併売されています。重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-ayap009",
+    "why": "同価格の選手使用モデル。"
+   },
+   {
+    "id": "l-aytr003",
+    "why": "価格が近いミッドカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBCA1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBCA1MD",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1MD_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBCA1S",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1S_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBCA1W",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBCA1W_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-striderbeat",
+  "brand": "Yonex",
+  "model": "パワークッション ストライダービート",
+  "series": "ストライダー",
+  "class": "オールラウンド",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2024年5月(公式API)",
+  "upper": "合成繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "インドネシア",
+  "jba": "",
+  "features": [
+   "pc",
+   "dsl",
+   "drm",
+   "ergo",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBSB1",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜29 cm",
+    "size_min": 22.0,
+    "size_max": 29.0,
+    "colors": [
+     "ホワイト／オレンジ"
+    ],
+    "price": 10450,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSB1_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-aytr013",
+    "why": "価格が近いローカットの入門クラス。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSB1_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBSB1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSB1_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-striderflow",
+  "brand": "Yonex",
+  "model": "パワークッション ストライダーフロー",
+  "series": "ストライダー",
+  "class": "オールラウンド",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2025年2月(公式API)",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "インドネシア",
+  "jba": "",
+  "features": [
+   "pc",
+   "ergo",
+   "lateral",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBSF1",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21〜28 cm",
+    "size_min": 21.0,
+    "size_max": 28.0,
+    "colors": [
+     "ホワイト／ブルー",
+     "ホワイト／ピンク",
+     "ホワイト／ネイビー／レッド"
+    ],
+    "price": 8470,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1_1/",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-aytt001",
+    "why": "価格が近い入門モデル(4E設計。2026年カタログ外)。"
+   },
+   {
+    "id": "l-aytr013",
+    "why": "カタログ掲載品では最も近い価格帯。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBSF1",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-striderflowj",
+  "brand": "Yonex",
+  "model": "パワークッション ストライダーフロー ジュニア",
+  "series": "ストライダー",
+  "class": "ジュニア",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "インドネシア",
+  "jba": "",
+  "features": [
+   "pc",
+   "ergo",
+   "lateral",
+   "round",
+   "radial"
+  ],
+  "variants": [
+   {
+    "code": "SHBSF1JB",
+    "label": "",
+    "width": "ジュニア",
+    "cut": "ロー",
+    "sizes": "18, 19, 20, 21, 22 cm",
+    "size_min": 18.0,
+    "size_max": 22.0,
+    "colors": [
+     "ホワイト／ミント"
+    ],
+    "price": 7810,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1JB_1/",
+    "note": ""
+   },
+   {
+    "code": "SHBSF1JB",
+    "label": "期間限定の値下げ色",
+    "width": "ジュニア",
+    "cut": "ロー",
+    "sizes": "18, 22 cm",
+    "size_min": 18.0,
+    "size_max": 22.0,
+    "colors": [
+     "ホワイト／スカイブルー"
+    ],
+    "price": 5082,
+    "price_type": "期間限定の値下げ価格(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1JB_2/",
+    "note": "",
+    "price_original": 7260
+   }
+  ],
+  "notes": [
+   "商品一覧APIには載っておらず、公式通販とカタログで確認しました。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-aytv002",
+    "why": "18cmからあるジュニア向けひもタイプ。"
+   },
+   {
+    "id": "l-aytr012",
+    "why": "19〜22cmのジュニア向け。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1JB_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBSF1JB",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1JB_1/"
+   },
+   {
+    "label": "ヨネックス公式通販 SHBSF1JB",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1JB_2/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "y-striderflowk",
+  "brand": "Yonex",
+  "model": "パワークッション ストライダーフロー キッズ",
+  "series": "ストライダー",
+  "class": "キッズ",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "2025年9月(公式API)",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "インドネシア",
+  "jba": "",
+  "features": [
+   "pc",
+   "ergo",
+   "lateral",
+   "round"
+  ],
+  "variants": [
+   {
+    "code": "SHBSF1K",
+    "label": "",
+    "width": "キッズ",
+    "cut": "ロー",
+    "sizes": "15, 16, 17 cm",
+    "size_min": 15.0,
+    "size_max": 17.0,
+    "colors": [
+     "ホワイト／ライム",
+     "ブラック/ブルー"
+    ],
+    "price": 6600,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1K_1/",
+    "note": ""
+   }
+  ],
+  "notes": [],
+  "review": [],
+  "similar": [
+   {
+    "id": "l-aytv012",
+    "why": "リーニンに15〜17cmはありません。最も小さい18cmからのベルト式。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "ヨネックス日本公式の商品一覧(API)",
+    "url": "https://www.yonex.co.jp/api/v1/1/product/list?limit=3000"
+   },
+   {
+    "label": "ヨネックス公式通販(yonexshop.jp)",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1K_1/"
+   },
+   {
+    "label": "2026年度ヨネックス バドミントンカタログ",
+    "url": "https://www.yonex.co.jp/assets/pdf/catalog/badminton/2026_badminton_catalog_rev.pdf?v=20261002"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ヨネックス公式通販 SHBSF1K",
+    "url": "https://yonexshop.jp/item/detail/1_1_SHBSF1K_1/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayat001",
+  "brand": "Li-Ning",
+  "model": "AYAT001 SAGA2 MAX",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "TPU+合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "boa",
+   "lnboom",
+   "boomfiber",
+   "lightfoam",
+   "probar",
+   "coolshell",
+   "supercarbon",
+   "tufftip"
+  ],
+  "variants": [
+   {
+    "code": "AYAT001",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "25〜29.5 cm",
+    "size_min": 25.0,
+    "size_max": 29.5,
+    "colors": [
+     "ホワイト",
+     "ブラック(新色)"
+    ],
+    "price": 22000,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001300",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが25〜29.5 cm、代理店通販は24.5〜29.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-88dial3",
+    "why": "BOAダイヤル式どうし。ヨネックスは3E/4Eでローカット、重量も公表。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.100",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001300"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001300"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000033224/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytv013",
+  "brand": "Li-Ning",
+  "model": "AYTV013",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年4月発売開始予定",
+  "upper": "化学繊維+TPU",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTV013",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "22〜27.5 cm",
+    "size_min": 22.0,
+    "size_max": 27.5,
+    "colors": [
+     "ホワイト/マルチパステル",
+     "ホワイト/ブラック"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001711",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "代理店通販の商品説明は内容が本品と合っていないため使っていません。",
+   "サイズはカタログが22〜27.5 cm、代理店通販は22.5〜27.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "同価格。ヨネックスはミッド/2E/4Eも選べます。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.100",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001711"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001712"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001711"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001712"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036187/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036188/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayav001",
+  "brand": "Li-Ning",
+  "model": "AYAV001 SAGA 3 PRO",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "TPU+ファイロン+E-TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "lnboom",
+   "boomfiber",
+   "carbonplate",
+   "probar",
+   "tufftip",
+   "tuffrb"
+  ],
+  "variants": [
+   {
+    "code": "AYAV001",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22.5〜29.5 cm",
+    "size_min": 22.5,
+    "size_max": 29.5,
+    "colors": [
+     "イエロー",
+     "ブラック/ブルー",
+     "ホワイト/レッド",
+     "マルチカラー(25.0〜29.5、新色)"
+    ],
+    "price": 17050,
+    "price_type": "オープン価格(代理店通販の販売価格・税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001664",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが22.5〜29.5 cm、代理店通販は21.5〜29.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-subaxia",
+    "why": "どちらも各社の反発重視の上位ローカット。サブアクシアは3E/4E/ウィメン。"
+   },
+   {
+    "id": "y-65z4",
+    "why": "定番の上位ローカットとの比較。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.100・103",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001664"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001683"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001664"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001683"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035867/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035894/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytu025",
+  "brand": "Li-Ning",
+  "model": "AYTU025",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年4月発売開始予定",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会公認を2026年度より取得予定(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTU025",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24.5〜29.5 cm",
+    "size_min": 24.5,
+    "size_max": 29.5,
+    "colors": [
+     "ホワイト/ブラック/ゴールド",
+     "ネイビー/ネオンレッド"
+    ],
+    "price": 11000,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001709",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近い。ヨネックスはつま先が広いエルゴシェイプ。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.101",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001709"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001710"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001709"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001710"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036185/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036186/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzv001",
+  "brand": "Li-Ning",
+  "model": "AYZV001",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年4月発売開始予定",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+ファイロン+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZV001",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜29.5 cm",
+    "size_min": 22.0,
+    "size_max": 29.5,
+    "colors": [
+     "ホワイト",
+     "ホワイト/シルバー",
+     "ブラック"
+    ],
+    "price": 19800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001713",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "カタログでは渡辺勇大選手が使用予定と紹介されています。",
+   "搭載テクノロジー名は公表を確認できていません。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-65z4",
+    "why": "同価格の定番。ヨネックスは2E/3E/4E/ウィメンから選べます。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.100",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001713"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001714"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001715"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001713"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001714"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001715"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036189/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036190/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayaw001",
+  "brand": "Li-Ning",
+  "model": "AYAW001 雷霆II PRO(THUNDER 2 PRO)",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年4月発売開始予定",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+ファイロン+TPU+カーボンファイバー",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "superboom",
+   "cloud",
+   "carbonplate",
+   "strikeloc",
+   "probar",
+   "tufftip"
+  ],
+  "variants": [
+   {
+    "code": "AYAW001",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "25〜29.5 cm",
+    "size_min": 25.0,
+    "size_max": 29.5,
+    "colors": [
+     "ブラック/パープル",
+     "ホワイト/ピンク"
+    ],
+    "price": 14300,
+    "price_type": "オープン価格(代理店通販の販売価格・税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001830",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "代理店通販にはCHINA MASTERS 2026限定色(AYAW001-9)もありますが、説明文ではローカット表記で、価格欄は仮の値が表示されていました。",
+   "サイズはカタログが25〜29.5 cm、代理店通販は21.5〜30 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "ミッドどうし。価格は同じ水準。"
+   },
+   {
+    "id": "y-eclipsionz3",
+    "why": "安定性重視のミッドと比べる場合(SHBELZ3MD)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.101",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001830"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001831"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001946"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001830"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001831"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001946"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000037622/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000037623/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzw007",
+  "brand": "Li-Ning",
+  "model": "AYZW007 Invincible ACE",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "2026年7月発売開始予定",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+ファイロン",
+  "origin": "中国",
+  "jba": "日本バドミントン協会公認を2026年度より取得予定(カタログ表示)",
+  "features": [
+   "cloud",
+   "bounse",
+   "carbonplate",
+   "tufftip",
+   "tuffrb"
+  ],
+  "variants": [
+   {
+    "code": "AYZW007",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "25〜29.5 cm",
+    "size_min": 25.0,
+    "size_max": 29.5,
+    "colors": [
+     "ホワイト",
+     "ブラック",
+     "ホワイト/ブラック"
+    ],
+    "price": 13200,
+    "price_type": "オープン価格(代理店通販の販売価格・税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001906",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが25〜29.5 cm、代理店通販は21.5〜28.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近いローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.102",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001906"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001907"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001908"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001906"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001907"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001908"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000037773/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000037774/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzu021",
+  "brand": "Li-Ning",
+  "model": "AYZU021 Mirage SE(影速SE)",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "lnboom",
+   "cloud",
+   "bounse",
+   "carbonplate",
+   "probar",
+   "tufftip",
+   "tuffrb"
+  ],
+  "variants": [
+   {
+    "code": "AYZU021",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜28.5 cm",
+    "size_min": 21.5,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト/レッド"
+    ],
+    "price": 17600,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001495",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが21.5〜28.5 cm、代理店通販は21.5〜29.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-aerusz2",
+    "why": "軽さ重視どうし。重量を公表しているのはヨネックスのみ。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.102",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001495"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001495"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035029/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayau007",
+  "brand": "Li-Ning",
+  "model": "AYAU007 HY-05 鶻鷹V(GYRFALCON)",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "carbonplate",
+   "pebax",
+   "rgshape"
+  ],
+  "variants": [
+   {
+    "code": "AYAU007",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜29 cm",
+    "size_min": 21.5,
+    "size_max": 29.0,
+    "colors": [
+     "ネオンピンク",
+     "ホワイト",
+     "ネオングリーン",
+     "ライトブルー"
+    ],
+    "price": 13200,
+    "price_type": "オープン価格(代理店通販の販売価格・税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001493",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "代理店の説明ではAYAS026と同じ仕様です。",
+   "代理店通販のページにサイズ別の在庫表がありません。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近いローカット。"
+   },
+   {
+    "id": "y-aerusz2",
+    "why": "軽さ重視の上位機と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.102",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001493"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001493"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035027/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayat003",
+  "brand": "Li-Ning",
+  "model": "AYAT003",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "TPU+合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "cloud",
+   "lnboom",
+   "vajra",
+   "carbonplate",
+   "probar"
+  ],
+  "variants": [
+   {
+    "code": "AYAT003",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "23.5〜28.5 cm",
+    "size_min": 23.5,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 13200,
+    "price_type": "オープン価格(代理店通販の販売価格・税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001476",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近いミッドカット(SHBCA2MD)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.102",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001476"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001476"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000034907/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayau003",
+  "brand": "Li-Ning",
+  "model": "AYAU003 Blade DF-01 Max(刀鋒MAX)",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+TPU+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "carbonplate",
+   "lnboom",
+   "bounse",
+   "cloud",
+   "vajra",
+   "probar",
+   "tufftip",
+   "tuffrb"
+  ],
+  "variants": [
+   {
+    "code": "AYAU003",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜29 cm",
+    "size_min": 21.5,
+    "size_max": 29.0,
+    "colors": [
+     "ホワイト",
+     "ホワイト/ブラック"
+    ],
+    "price": 17600,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001494",
+    "note": ""
+   },
+   {
+    "code": "AYAU003-7",
+    "label": "志田千陽モデル",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜26 cm",
+    "size_min": 21.5,
+    "size_max": 26.0,
+    "colors": [
+     "パープル"
+    ],
+    "price": 18150,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001933",
+    "note": "代理店の説明には靴幅E(2.5E)とあり、基本モデルの3E表記と食い違います。"
+   },
+   {
+    "code": "AYAU003-8",
+    "label": "志田千陽モデル",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜26 cm",
+    "size_min": 21.5,
+    "size_max": 26.0,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 18150,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001937",
+    "note": "代理店の説明には靴幅E(2.5E)とあり、基本モデルの3E表記と食い違います。"
+   }
+  ],
+  "notes": [
+   "渡辺勇大選手の使用モデルとして紹介されています。",
+   "サイズはカタログが21.5〜29 cm、代理店通販は21.5〜30 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-65z4",
+    "why": "価格帯が近い定番オールラウンド。"
+   },
+   {
+    "id": "y-eclipsionz3",
+    "why": "安定性重視の機種と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.103",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001494"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001933"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001937"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001494"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001933"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001937"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035028/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000037804/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzu001",
+  "brand": "Li-Ning",
+  "model": "AYZU001 SAGA2 SE",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+TPU+合成皮革",
+  "midsole": "",
+  "sole": "ゴム",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "vajra",
+   "cloud",
+   "bounse",
+   "lnboom",
+   "carbonplate",
+   "probar"
+  ],
+  "variants": [
+   {
+    "code": "AYZU001",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜28.5 cm",
+    "size_min": 21.5,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト"
+    ],
+    "price": 18150,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001622",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "代理店通販のページにサイズ別の在庫表がありません。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-eclipsionz3",
+    "why": "価格が近いローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.104",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001622"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001622"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035599/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayar033",
+  "brand": "Li-Ning",
+  "model": "AYAR033",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革",
+  "midsole": "TPU+カーボンファイバー",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "carbonplate"
+  ],
+  "variants": [
+   {
+    "code": "AYAR033",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "レッド",
+     "ブラック"
+    ],
+    "price": 16500,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000907",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "キム・アストルプ、アンダース・スカールプ・ラスムセン両選手の使用モデル(カタログ)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadedrive3",
+    "why": "価格が近いオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.105",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000907"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000907"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000030942/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzu019",
+  "brand": "Li-Ning",
+  "model": "AYZU019 Halberd 2.0",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "coolshell",
+   "carboncloth",
+   "carbonplate",
+   "lnboom",
+   "probar",
+   "tufftip",
+   "tuffrb"
+  ],
+  "variants": [
+   {
+    "code": "AYZU019",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜25.5 cm",
+    "size_min": 21.5,
+    "size_max": 25.5,
+    "colors": [
+     "ホワイト/ライトブルー"
+    ],
+    "price": 16500,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001623",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadedrive3",
+    "why": "価格が近いオールラウンド。"
+   },
+   {
+    "id": "y-eclipsionz3",
+    "why": "ウィメンサイズで比べる場合(SHBELZ3L)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.104",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001623"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001623"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035600/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytr013",
+  "brand": "Li-Ning",
+  "model": "AYTR013",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "TPU",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTR013",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト/ブルー",
+     "ブラック/ピンク"
+    ],
+    "price": 9900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001009",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近い入門クラス。22cmからあります。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.105",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001009"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001009"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000030950/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayap009",
+  "brand": "Li-Ning",
+  "model": "AYAP009",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "carbonplate"
+  ],
+  "variants": [
+   {
+    "code": "AYAP009",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "18.5〜28.5 cm",
+    "size_min": 18.5,
+    "size_max": 28.5,
+    "colors": [
+     "ブラック"
+    ],
+    "price": 12100,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000900",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "18.5〜21.5cmのジュニアサイズはデザインが少し異なります(18.5/19.5/20.5/21.5cm)。渡辺勇大選手の使用モデル。",
+   "カーボンプレートは代理店の商品説明にもとづきます。",
+   "代理店通販のページにサイズ別の在庫表がありません。",
+   "重量は公表されていません。"
+  ],
+  "review": [
+   {
+    "kind": "購入者レビュー",
+    "about": "AYAP009 6件、2020〜2023年(平均4.17)",
+    "text": "大きめという声が3件あり、普段のヨネックスと同じ26.5cmを選んで少し大きかったという投稿も。クッションは良いという声と、バドミントンのフットワークに向くという感想があります。子ども用に買った人が多く、耐久性やグリップへの言及はほぼありません。",
+    "source": "楽天市場(SUNFAST店)",
+    "url": "https://review.rakuten.co.jp/review/item/1/258285_10100595/1.1/"
+   }
+  ],
+  "similar": [
+   {
+    "id": "y-cascadeaccel1",
+    "why": "同価格。ヨネックスは2E/4Eやミッドも選べます。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.104",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000900"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001410"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000900"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001410"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000029308/"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000033256/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytr003",
+  "brand": "Li-Ning",
+  "model": "AYTR003",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTR003",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "24〜28 cm",
+    "size_min": 24.0,
+    "size_max": 28.0,
+    "colors": [
+     "ホワイト/ライトブルー/イエロー"
+    ],
+    "price": 9900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001007",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが24〜28 cm、代理店通販は24〜28.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel1",
+    "why": "ミッドどうし(SHBCA1MD)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.105",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001007"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001007"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000029102/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayan015",
+  "brand": "Li-Ning",
+  "model": "AYAN015",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+TPU",
+  "midsole": "合成樹脂",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYAN015",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜27.5 cm",
+    "size_min": 24.0,
+    "size_max": 27.5,
+    "colors": [
+     "ブラック"
+    ],
+    "price": 15400,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000895",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "ローカットに足首サポーターが付いた形状です。",
+   "代理店の説明はソールが柔らかめ・通気性高め。",
+   "サイズはカタログが24〜27.5 cm、代理店通販は24〜28.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [
+   {
+    "kind": "購入者レビュー",
+    "about": "AYAN015 1件、2019年3月",
+    "text": "軽くて安定感があり素早く動ける。クッションはヨネックスほどではないが中敷き交換で対応でき、通気性がよく蒸れにくいという内容。",
+    "source": "SUNFAST",
+    "url": "https://www.sunfast.jp/shopdetail/000000018812/"
+   }
+  ],
+  "similar": [
+   {
+    "id": "y-eclipsionz3",
+    "why": "足首を支える形で比べる場合(SHBELZ3MD)。"
+   },
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近い。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.106",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000895"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000895"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000018812/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzq003",
+  "brand": "Li-Ning",
+  "model": "AYZQ003",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZQ003",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "レッド"
+    ],
+    "price": 11000,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001033",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "代理店通販のアッパー素材表記は「KPU・化学繊維・合成皮革」で、カタログの「人工皮革」と異なります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近いローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.107",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001033"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001033"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000027472/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayaq007",
+  "brand": "Li-Ning",
+  "model": "AYAQ007",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+合成皮革+TPU",
+  "midsole": "合成樹脂",
+  "sole": "ゴム",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYAQ007",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "ディープパープル"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000905",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "同価格のミッド(SHBCA2MD)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.106",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000905"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000905"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000029099/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzn009",
+  "brand": "Li-Ning",
+  "model": "AYZN009",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZN009",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜28 cm",
+    "size_min": 24.0,
+    "size_max": 28.0,
+    "colors": [
+     "シルバー"
+    ],
+    "price": 14850,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001027",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズ限定商品です。",
+   "サイズはカタログが24〜28 cm、代理店通販は24〜28.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近いローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.107",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001027"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001027"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000014673/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayaq009",
+  "brand": "Li-Ning",
+  "model": "AYAQ009",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "合成樹脂+カーボンファイバー",
+  "sole": "ゴム",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "carbonplate"
+  ],
+  "variants": [
+   {
+    "code": "AYAQ009",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "24.5〜26.5 cm",
+    "size_min": 24.5,
+    "size_max": 26.5,
+    "colors": [
+     "ホワイト/ブラック"
+    ],
+    "price": 18700,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000906",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが24.5〜26.5 cm、代理店通販は24〜28.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-eclipsionz3",
+    "why": "同価格のミッド(SHBELZ3MD)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.106",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000906"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000906"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000029100/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytm067",
+  "brand": "Li-Ning",
+  "model": "AYTM067",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTM067",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24.5〜27.5 cm",
+    "size_min": 24.5,
+    "size_max": 27.5,
+    "colors": [
+     "ブルー"
+    ],
+    "price": 11880,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000991",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが24.5〜27.5 cm、代理店通販は24〜28.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel1",
+    "why": "価格が近いローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.107",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000991"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000991"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000014667/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzq007",
+  "brand": "Li-Ning",
+  "model": "AYZQ007",
+  "series": "",
+  "class": "",
+  "status": "数量限定",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZQ007",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "レッド"
+    ],
+    "price": 14300,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001034",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "同価格のローカット。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.108",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001034"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001034"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000027473/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzn006",
+  "brand": "Li-Ning",
+  "model": "AYZN006",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "レディース",
+  "release": "",
+  "upper": "TPU+合成皮革+化学繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム+EVA",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZN006",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "22〜24.5 cm",
+    "size_min": 22.0,
+    "size_max": 24.5,
+    "colors": [
+     "水色/ホワイト",
+     "ピンク/パープル"
+    ],
+    "price": 12100,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001026",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが22〜24.5 cm、代理店通販は21.5〜24.5 cmで食い違いがあります。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel1",
+    "why": "価格が同じローカット(22cmから)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.108",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001026"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000018815/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytn062",
+  "brand": "Li-Ning",
+  "model": "AYTN062",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "レディース",
+  "release": "",
+  "upper": "TPU+合成皮革+化学繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム+EVA",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTN062",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜24.5 cm",
+    "size_min": 21.5,
+    "size_max": 24.5,
+    "colors": [
+     "ピンク"
+    ],
+    "price": 10450,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001001",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflow",
+    "why": "価格が近いローカット(ピンク系あり)。"
+   },
+   {
+    "id": "y-striderbeat",
+    "why": "同価格帯。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.110",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001001"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001001"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000018814/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytr012",
+  "brand": "Li-Ning",
+  "model": "AYTR012",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "IP",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTR012",
+    "label": "",
+    "width": "公表なし",
+    "cut": "ロー",
+    "sizes": "19〜22 cm",
+    "size_min": 19.0,
+    "size_max": 22.0,
+    "colors": [
+     "ネイビー/ホワイト"
+    ],
+    "price": 8800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001008",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "価格が近いジュニアモデル(18〜22cm)。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.110",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001008"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001008"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000030949/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytv012",
+  "brand": "Li-Ning",
+  "model": "AYTV012",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+ファイロン",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "probar",
+   "tufftip"
+  ],
+  "variants": [
+   {
+    "code": "AYTV012",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "18〜21 cm",
+    "size_min": 18.0,
+    "size_max": 21.0,
+    "colors": [
+     "ホワイト/レッド",
+     "ホワイト/グリーン/オレンジ",
+     "オレンジ/ホワイト",
+     "ブラック/ネオングリーン"
+    ],
+    "price": 9900,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001621",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが18〜21 cm、代理店通販は18〜22 cmで食い違いがあります。",
+   "足幅4Eは代理店通販の説明によるもので、カタログには記載がありません。面ファスナー(ベルト)式です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "ジュニア向けの近い価格帯。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.110",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001621"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001621"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035598/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytt008",
+  "brand": "Li-Ning",
+  "model": "AYTT008",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "合成皮革+化学繊維+TPU",
+  "midsole": "IP",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTT008",
+    "label": "",
+    "width": "公表なし",
+    "cut": "ロー",
+    "sizes": "19〜22 cm",
+    "size_min": 19.0,
+    "size_max": 22.0,
+    "colors": [
+     "ホワイト/ブラック",
+     "ホワイト/オレンジ"
+    ],
+    "price": 9350,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001302",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "価格が近いジュニアモデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.111",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001302"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001302"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000033226/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytv002",
+  "brand": "Li-Ning",
+  "model": "AYTV002",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "",
+  "sole": "ゴム+IP+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "probar",
+   "tufftip"
+  ],
+  "variants": [
+   {
+    "code": "AYTV002",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "18〜21 cm",
+    "size_min": 18.0,
+    "size_max": 21.0,
+    "colors": [
+     "ホワイト",
+     "ブラック",
+     "ホワイト/レッド"
+    ],
+    "price": 8800,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001620",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "サイズはカタログが18〜21 cm、代理店通販は18〜22 cmで食い違いがあります。",
+   "足幅4Eは代理店通販の説明によるもので、カタログには記載がありません。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "価格が近いジュニアモデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.110",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   },
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001620"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001620"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000035597/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytt040",
+  "brand": "Li-Ning",
+  "model": "AYTT040",
+  "series": "",
+  "class": "",
+  "status": "現行",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "合成皮革",
+  "midsole": "",
+  "sole": "ゴム(RB)+EVA樹脂+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(カタログ表示)",
+  "features": [
+   "fitgo"
+  ],
+  "variants": [
+   {
+    "code": "AYTT040",
+    "label": "",
+    "width": "4E",
+    "cut": "ロー",
+    "sizes": "19〜21 cm",
+    "size_min": 19.0,
+    "size_max": 21.0,
+    "colors": [
+     "ホワイト",
+     "イエロー"
+    ],
+    "price": 13200,
+    "price_type": "定価(税込)",
+    "weight": "",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "代理店通販の商品ページは確認できませんでした(カタログ掲載のみ)。",
+   "足幅4Eは国内専門店(SUNFAST)の説明によるもので、カタログには記載がありません。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "ダイヤル式ではありませんが、ヨネックスのジュニアで最も近い機種。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "国内代理店Funport 2026カタログ p.111",
+    "url": "https://funport.co.jp/pdf/funport2026.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000036266/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayan011",
+  "brand": "Li-Ning",
+  "model": "AYAN011",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "繊維+TPU",
+  "midsole": "ファイロン",
+  "sole": "ゴム+EVA",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYAN011",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "ブラック"
+    ],
+    "price": 15950,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000894",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "代理店の説明はソール柔らかめ・通気性は中。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近い現行のオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000894"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000894"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000018811/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayap013",
+  "brand": "Li-Ning",
+  "model": "AYAP013",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+合成皮革+TPU",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYAP013",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "イエロー/レッド/水色",
+     "ネイビー/ゴールド"
+    ],
+    "price": 15400,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000901",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近い現行のオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000901"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000901"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000021830/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayar034",
+  "brand": "Li-Ning",
+  "model": "AYAR034",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "レディース",
+  "release": "",
+  "upper": "合成皮革",
+  "midsole": "TPU+カーボンファイバー",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "carbonplate"
+  ],
+  "variants": [
+   {
+    "code": "AYAR034",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜24.5 cm",
+    "size_min": 21.5,
+    "size_max": 24.5,
+    "colors": [
+     "ホワイト",
+     "ホワイト/ピンク"
+    ],
+    "price": 16500,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000908",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadedrive3",
+    "why": "価格が近い現行のオールラウンド。"
+   },
+   {
+    "id": "y-eclipsionz3",
+    "why": "ウィメン版(SHBELZ3L)と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000908"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000908"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000030943/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayas026",
+  "brand": "Li-Ning",
+  "model": "AYAS026",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+合成皮革+メッシュ",
+  "midsole": "合成樹脂+カーボン",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "carbonplate",
+   "pebax",
+   "rgshape"
+  ],
+  "variants": [
+   {
+    "code": "AYAS026",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "21.5〜28.5 cm",
+    "size_min": 21.5,
+    "size_max": 28.5,
+    "colors": [
+     "WT/BL"
+    ],
+    "price": 13200,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "334g(26.5cm片足、代理店表示)",
+    "url": "https://order.funport.co.jp/view/item/000000000909",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "現行のAYAU007と同じ仕様と説明されています(AYAU007はカタログ上ローカット表記で、カット表記が食い違います)。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近い現行のオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000909"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000909"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000032185/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayas028",
+  "brand": "Li-Ning",
+  "model": "AYAS028",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革",
+  "midsole": "TPU+カーボンファイバー",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "carbonplate"
+  ],
+  "variants": [
+   {
+    "code": "AYAS028",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "23〜28.5 cm",
+    "size_min": 23.0,
+    "size_max": 28.5,
+    "colors": [
+     "ブラック"
+    ],
+    "price": 16500,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001250",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadedrive3",
+    "why": "価格が近い現行のオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001250"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001250"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000032401/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayas036",
+  "brand": "Li-Ning",
+  "model": "AYAS036",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革",
+  "midsole": "TPU+カーボンファイバー",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "carbonplate"
+  ],
+  "variants": [
+   {
+    "code": "AYAS036",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜28.5 cm",
+    "size_min": 21.5,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト/ゴールド"
+    ],
+    "price": 15400,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000911",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadedrive3",
+    "why": "価格が近い現行のオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000911"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000911"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000030945/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayat005",
+  "brand": "Li-Ning",
+  "model": "AYAT005 Blade DF-01 Pro系",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "",
+  "midsole": "",
+  "sole": "",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "carbonplate",
+   "probar",
+   "tuffrb",
+   "tufftip",
+   "cloud",
+   "bounse",
+   "lnboom"
+  ],
+  "variants": [
+   {
+    "code": "AYAT005",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "21.5〜29.5 cm",
+    "size_min": 21.5,
+    "size_max": 29.5,
+    "colors": [
+     "WT",
+     "WT/BK"
+    ],
+    "price": 16500,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001359",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [
+   {
+    "kind": "知恵袋の回答(1人)",
+    "about": "AYAT005 2024年9月",
+    "text": "友人のものを短時間試した人の回答で、履き心地は普通、クッションは特別よくはなく、やや大きめ(特に幅)。ヨネックスより摩耗が早そうで、部活で頻繁に使う人には勧めないという内容。",
+    "source": "Yahoo!知恵袋",
+    "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13304469143"
+   }
+  ],
+  "similar": [
+   {
+    "id": "y-cascadedrive3",
+    "why": "価格が近い現行のオールラウンド。"
+   },
+   {
+    "id": "y-65z4",
+    "why": "定番オールラウンドと比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001359"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001359"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000033283/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytj073",
+  "brand": "Li-Ning",
+  "model": "AYTJ073",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+メッシュ",
+  "midsole": "",
+  "sole": "ゴム+EVA+TPU",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTJ073",
+    "label": "",
+    "width": "3E",
+    "cut": "公表なし",
+    "sizes": "24.5〜28.5 cm",
+    "size_min": 24.5,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト",
+     "レッド/ブルー",
+     "イエロー",
+     "ブルー/イエロー"
+    ],
+    "price": 10120,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000964",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近い現行の入門クラス。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000964"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000964"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytl033",
+  "brand": "Li-Ning",
+  "model": "AYTL033",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTL033",
+    "label": "",
+    "width": "4E",
+    "cut": "公表なし",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "レッドxブラック"
+    ],
+    "price": 11000,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000982",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "代理店の素材表記はアウトソールとミッドソールが入れ替わっている可能性があります。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel1",
+    "why": "4Eワイド(SHBCA1W)と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000982"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000982"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000013706/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytm084",
+  "brand": "Li-Ning",
+  "model": "AYTM084",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTM084",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "19, 20, 21, 22 cm",
+    "size_min": 19.0,
+    "size_max": 22.0,
+    "colors": [
+     "迷彩グレー"
+    ],
+    "price": 8250,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000996",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "現行のジュニアモデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000996"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000996"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000014670/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytn034",
+  "brand": "Li-Ning",
+  "model": "AYTN034",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "レディース",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTN034",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "21.5〜24.5 cm",
+    "size_min": 21.5,
+    "size_max": 24.5,
+    "colors": [
+     "ピンク",
+     "ネイビー"
+    ],
+    "price": 11000,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000000998",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近い現行の入門クラス。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000998"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000000998"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000014672/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytn053",
+  "brand": "Li-Ning",
+  "model": "AYTN053",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "繊維+TPU+合成皮革",
+  "midsole": "ファイロン",
+  "sole": "ゴム+EVA",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTN053",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "24〜28.5 cm",
+    "size_min": 24.0,
+    "size_max": 28.5,
+    "colors": [
+     "-2",
+     "-4"
+    ],
+    "price": 10450,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001000",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近い現行の入門クラス。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001000"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001000"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000018813/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytp031",
+  "brand": "Li-Ning",
+  "model": "AYTP031 Ranger IV TD",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "化学繊維+TPU+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTP031",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "24〜28.5, 29.5 cm",
+    "size_min": 24.0,
+    "size_max": 29.5,
+    "colors": [
+     "ホワイト",
+     "ネイビー"
+    ],
+    "price": 11550,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001005",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel1",
+    "why": "価格が近いオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001005"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001005"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000021832/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytq006",
+  "brand": "Li-Ning",
+  "model": "AYTQ006",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "化学繊維+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTQ006",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "19, 20, 21 cm",
+    "size_min": 19.0,
+    "size_max": 21.0,
+    "colors": [
+     "レッド"
+    ],
+    "price": 9350,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001006",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "現行のジュニアモデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001006"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001006"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000027470/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytr032",
+  "brand": "Li-Ning",
+  "model": "AYTR032",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "レディース",
+  "release": "",
+  "upper": "化学繊維+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTR032",
+    "label": "",
+    "width": "3E",
+    "cut": "ロー",
+    "sizes": "19, 20, 21, 22 cm",
+    "size_min": 19.0,
+    "size_max": 22.0,
+    "colors": [
+     "ホワイト/ブルー"
+    ],
+    "price": 8250,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001013",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "現行のジュニアモデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001013"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001013"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzp002",
+  "brand": "Li-Ning",
+  "model": "AYZP002",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "レディース",
+  "release": "",
+  "upper": "人工皮革",
+  "midsole": "",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZP002",
+    "label": "",
+    "width": "3E",
+    "cut": "ミッド",
+    "sizes": "21.5〜24.5 cm",
+    "size_min": 21.5,
+    "size_max": 24.5,
+    "colors": [
+     "ホワイト",
+     "ピンク"
+    ],
+    "price": 13200,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001028",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "ミッド(SHBCA2MD)と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001028"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001028"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000019909/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzp006",
+  "brand": "Li-Ning",
+  "model": "AYZP006 SONIC BOOM 3.0",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "レディース",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZP006",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "21.5〜24.5 cm",
+    "size_min": 21.5,
+    "size_max": 24.5,
+    "colors": [
+     "水色",
+     "ホワイト/ブラック"
+    ],
+    "price": 16500,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001029",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-eclipsionz3",
+    "why": "ウィメン版(SHBELZ3L)と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001029"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001029"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000021835/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzq002",
+  "brand": "Li-Ning",
+  "model": "AYZQ002",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "レディース",
+  "release": "",
+  "upper": "化学繊維+合成皮革",
+  "midsole": "合成樹脂",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYZQ002",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "21.5〜24.5 cm",
+    "size_min": 21.5,
+    "size_max": 24.5,
+    "colors": [
+     "ライトグリーン",
+     "ライトコーラル"
+    ],
+    "price": 11000,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001032",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderbeat",
+    "why": "価格が近い現行の入門クラス。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001032"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001032"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000027471/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzs018",
+  "brand": "Li-Ning",
+  "model": "AYZS018",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+化学繊維",
+  "midsole": "TPU+カーボンファイバープレート",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "carbonplate",
+   "bounse",
+   "lnboom"
+  ],
+  "variants": [
+   {
+    "code": "AYZS018",
+    "label": "",
+    "width": "3E",
+    "cut": "公表なし",
+    "sizes": "21.5〜28.5 cm",
+    "size_min": 21.5,
+    "size_max": 28.5,
+    "colors": [
+     "ホワイト",
+     "ブラック"
+    ],
+    "price": 13200,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001240",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [
+   {
+    "kind": "購入者レビュー",
+    "about": "AYZS018 1件、2025年2月",
+    "text": "少しきつめで、足幅が狭くフィット感が好きな人向きとの感想。底は厚めで滑りにくい印象。一方で土踏まずの痛みが続いたことと、紐が締まりにくく2か月で紐通し部分が破れたことを指摘しています。",
+    "source": "SUNFAST",
+    "url": "https://www.sunfast.jp/shopdetail/000000032394/"
+   }
+  ],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "価格が近い現行のオールラウンド。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001240"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001240"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000032394/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-ayzt005",
+  "brand": "Li-Ning",
+  "model": "AYZT005",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+テキスタイル+TPU",
+  "midsole": "TPU+ファイロン",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [
+   "probar",
+   "tuffrb",
+   "lightfoam"
+  ],
+  "variants": [
+   {
+    "code": "AYZT005",
+    "label": "",
+    "width": "4E",
+    "cut": "公表なし",
+    "sizes": "21.5〜29.5 cm",
+    "size_min": 21.5,
+    "size_max": 29.5,
+    "colors": [
+     "WT",
+     "BL",
+     "BK/WT"
+    ],
+    "price": 13200,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001304",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-cascadeaccel2",
+    "why": "4Eワイド(SHBCA2W)と比べる場合。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001304"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001304"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000033228/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytt010",
+  "brand": "Li-Ning",
+  "model": "AYTT010",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "ジュニア・キッズ",
+  "release": "",
+  "upper": "合成皮革+テキスタイル",
+  "midsole": "TPU+ファイロン",
+  "sole": "ゴム底",
+  "origin": "中国",
+  "jba": "",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTT010",
+    "label": "",
+    "width": "公表なし",
+    "cut": "公表なし",
+    "sizes": "19, 20, 21 cm",
+    "size_min": 19.0,
+    "size_max": 21.0,
+    "colors": [
+     "WT/GR",
+     "WT/PP"
+    ],
+    "price": 7700,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001303",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "面ファスナー式です。",
+   "在庫はごくわずかでした(2026-12-17時点)。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflowj",
+    "why": "現行のジュニアモデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001303"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001303"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000033227/"
+   }
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "l-aytt001",
+  "brand": "Li-Ning",
+  "model": "AYTT001 ALMIGHTY(-6/-7)",
+  "series": "",
+  "class": "",
+  "status": "カタログ外(代理店在庫)",
+  "audience": "一般(ユニ・レディース)",
+  "release": "",
+  "upper": "合成皮革+テキスタイル",
+  "midsole": "TPU+ファイロン",
+  "sole": "ゴム底+EVA",
+  "origin": "中国",
+  "jba": "日本バドミントン協会審査合格品(代理店の表示)",
+  "features": [],
+  "variants": [
+   {
+    "code": "AYTT001",
+    "label": "",
+    "width": "4E",
+    "cut": "公表なし",
+    "sizes": "21.5〜29.5 cm",
+    "size_min": 21.5,
+    "size_max": 29.5,
+    "colors": [
+     "WT/BL",
+     "WT/PK/LBL",
+     "BK"
+    ],
+    "price": 8800,
+    "price_type": "代理店通販の販売価格(税込)",
+    "weight": "",
+    "url": "https://order.funport.co.jp/view/item/000000001828",
+    "note": ""
+   }
+  ],
+  "notes": [
+   "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
+   "重量は公表されていません。"
+  ],
+  "review": [],
+  "similar": [
+   {
+    "id": "y-striderflow",
+    "why": "価格が近い入門モデル。"
+   }
+  ],
+  "japan": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001828"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Funport公式通販",
+    "url": "https://order.funport.co.jp/view/item/000000001828"
+   },
+   {
+    "label": "Funport公式通販(-7)",
+    "url": "https://order.funport.co.jp/view/item/000000001829"
+   },
+   {
+    "label": "SUNFAST(国内専門店)",
+    "url": "https://www.sunfast.jp/shopdetail/000000037624/"
+   }
+  ],
+  "checked": "2026-12-17"
+ }
+]
