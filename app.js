@@ -266,6 +266,12 @@ function variantHtml(v) {
   </div>`;
 }
 
+function midsolePartsHtml(s) {
+  const parts = s.midsole_parts || [];
+  if (!parts.length) return "";
+  return `<ul class="ms-parts">${parts.map(q => `<li><b>${esc(q.name)}</b><span class="ms-where">${esc(q.where)}</span><span class="ms-src">根拠: ${esc(q.src)}</span></li>`).join("")}</ul>`;
+}
+
 function specRow(label, value) {
   return `<tr><th>${label}</th><td>${value}</td></tr>`;
 }
@@ -350,7 +356,7 @@ function openDetail(id) {
   const similar = s.similar.map(m => [SHOES.find(x => x.id === m.id), m.why]).filter(([o]) => o);
   const specs = [
     s.class ? specRow("性能分類", esc(s.class)) : "",
-    ...PARTS.map(([k, label]) => specRow(label, s[k] ? esc(s[k]) : '<span class="muted">公表なし</span>')),
+    ...PARTS.map(([k, label]) => specRow(label, (s[k] ? esc(s[k]) : '<span class="muted">公表なし</span>') + (k === "midsole" ? midsolePartsHtml(s) : ""))),
     specRow("原産国", esc(s.origin)),
     specRow("発売時期", s.release ? esc(s.release) : '<span class="muted">未確認</span>'),
     specRow("対象", esc(s.audience)),

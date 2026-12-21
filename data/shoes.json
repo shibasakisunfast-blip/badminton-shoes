@@ -3555,7 +3555,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "TPU+合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "TPU+カーボンファイバー(国内代理店の素材表記)",
   "sole": "ゴム",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -3776,7 +3776,39 @@
     "url": "https://www.sunfast.jp/shopdetail/000000033224/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "ミッドソール素材(範囲の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "lightfoam",
+    "name": "LIGHT FOAM",
+    "where": "ミッドソール用の軽量発泡材(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバー",
+    "where": "ミッドソールの素材欄に記載(形や位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "前足部とかかとをつなぐミッドソール部に埋め込み",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD",
+    "where": "ミッドソール(範囲の記載なし)",
+    "src": "中国公式カタログのアイコン"
+   }
+  ]
  },
  {
   "id": "l-aytv013",
@@ -3788,7 +3820,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "2026年4月発売開始予定",
   "upper": "化学繊維+TPU",
-  "midsole": "",
+  "midsole": "PHYLON+TPU(中国公式カタログの底材表記)",
   "sole": "ゴム+EVA+TPU",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -4001,7 +4033,27 @@
     "url": "https://www.sunfast.jp/shopdetail/000000036188/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD PLUS",
+    "where": "全足長",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "かかとの後ろ側に充填",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "",
+    "name": "TPUフレーム",
+    "where": "土踏まずとかかとの2か所。横ブレとねじれを抑える",
+    "src": "中国公式カタログ"
+   }
+  ]
  },
  {
   "id": "l-ayav001",
@@ -4013,7 +4065,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "BOOM+カーボンファイバー+TPU(国内代理店の素材表記)",
   "sole": "TPU+ファイロン+E-TPU",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -4249,7 +4301,33 @@
     "url": "https://www.sunfast.jp/shopdetail/000000035894/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUDフレーム",
+    "where": "ミッドソール全体の枠(安定性を高める)",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "前足部とかかとに内蔵",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "土踏まず(指1本ぶんの形)",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytu025",
@@ -4484,7 +4562,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "2026年4月発売開始予定",
   "upper": "合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "PHYLON(中国公式カタログの底材表記)",
   "sole": "ゴム+ファイロン+TPU",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -4712,7 +4790,45 @@
     "url": "https://www.sunfast.jp/shopdetail/000000036190/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "",
+    "name": "フォーム素材のミッドソール",
+    "where": "かかとからつま先まで",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "bounse",
+    "name": "BOUNSE+",
+    "where": "前足部",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "かかと",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンプレート+TPUフレーム",
+    "where": "土踏まず",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC(アーチサポート)",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD",
+    "where": "ミッドソール(範囲の記載なし)",
+    "src": "中国公式カタログのアイコン"
+   }
+  ]
  },
  {
   "id": "l-ayaw001",
@@ -4724,7 +4840,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "2026年4月発売開始予定",
   "upper": "合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "PHYLON+SUPER BOOM+TPU+カーボンファイバー(中国公式カタログの底材表記)",
   "sole": "ゴム+ファイロン+TPU+カーボンファイバー",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -4962,7 +5078,39 @@
     "url": "https://www.sunfast.jp/shopdetail/000000037623/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "superboom",
+    "name": "SUPER BOOM",
+    "where": "前足部とかかとの2か所(分解図では2つのブロック)",
+    "src": "リーニンの分解図・中国公式カタログ"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "中足部(土踏まず)。ねじれを抑える",
+    "src": "リーニンの分解図・中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "土踏まず側。前足部とかかとをつなぐ",
+    "src": "リーニンの分解図"
+   },
+   {
+    "id": "",
+    "name": "外側TPUサポート部品",
+    "where": "足の外側。カーボンプレートとの二重のねじれ止め",
+    "src": "リーニンの分解図・中国公式カタログ"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD PLUS",
+    "where": "ミッドソール本体(全足長)。分解図では本体枠の下側を指す",
+    "src": "リーニンの分解図・中国公式カタログ"
+   }
+  ]
  },
  {
   "id": "l-ayzw007",
@@ -4974,7 +5122,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "2026年7月発売開始予定",
   "upper": "合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "PHYLON+TPU+カーボンファイバー(中国公式カタログの底材表記)",
   "sole": "ゴム+ファイロン",
   "origin": "中国",
   "jba": "日本バドミントン協会公認を2026年度より取得予定(カタログ表示)",
@@ -5193,7 +5341,33 @@
     "url": "https://www.sunfast.jp/shopdetail/000000037774/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD",
+    "where": "全足長",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "bounse",
+    "name": "BOUNSE+",
+    "where": "前足部",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "中足部(土踏まず)",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "",
+    "name": "外側TPU",
+    "where": "足の外側。ねじれに対する安定",
+    "src": "中国公式カタログ"
+   }
+  ]
  },
  {
   "id": "l-ayzu021",
@@ -5205,7 +5379,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "BOOM+カーボンファイバー(国内代理店の素材表記)",
   "sole": "ゴム+EVA+TPU",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -5414,7 +5588,39 @@
     "url": "https://www.sunfast.jp/shopdetail/000000035029/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "ミッドソール素材(範囲の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "ミッドソール素材欄に記載(シューズ底部)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD PLUS",
+    "where": "ミッドソール(説明は『ミッドソールはポリマー素材』)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "bounse",
+    "name": "LI-NING BOUNSE+",
+    "where": "ミッドソール素材(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-ayau007",
@@ -5460,7 +5666,8 @@
   "notes": [
    "代理店の説明ではAYAS026と同じ仕様です。",
    "代理店通販のページにサイズ別の在庫表がありません。",
-   "重量は公表されていません。"
+   "重量は公表されていません。",
+   "カーボンプレートとPEBAX支柱は、説明が『アウトソール内部』としているためミッドソール欄には入れていません。"
   ],
   "review": [
    {
@@ -5651,7 +5858,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "TPU+合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "TPU+カーボンファイバープレート+BOOM(国内代理店の素材表記)",
   "sole": "ゴム",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -5864,7 +6071,39 @@
     "url": "https://www.sunfast.jp/shopdetail/000000034907/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "",
+    "name": "中空ミッドソール構造",
+    "where": "ミッドソール(バドミントンシューズで業界初と説明)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD",
+    "where": "ミッドソール",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "ミッドソール",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "ミッドソール素材欄に記載(シューズ底部)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-ayau003",
@@ -5876,7 +6115,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "合成皮革+TPU+化学繊維",
-  "midsole": "",
+  "midsole": "TPU+カーボンファイバー+BOOM(国内代理店の素材表記)",
   "sole": "ゴム+EVA+TPU",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -6196,7 +6435,39 @@
     "url": "https://www.sunfast.jp/shopdetail/000000037804/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "bounse",
+    "name": "BOUNSE+",
+    "where": "前足部(蹴り出しの反応)",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "かかと(着地の衝撃を和らげる)",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート+TPUフレーム",
+    "where": "土踏まず(ねじれを抑える)",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD",
+    "where": "ミッドソール(範囲の記載なし)",
+    "src": "中国公式カタログのアイコン・国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-ayzu001",
@@ -6208,7 +6479,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "化学繊維+TPU+合成皮革",
-  "midsole": "",
+  "midsole": "PHYLON+BOOM+カーボンファイバー(中国公式カタログの底材表記)",
   "sole": "ゴム",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -6425,7 +6696,39 @@
     "url": "https://www.sunfast.jp/shopdetail/000000035599/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUDフレーム",
+    "where": "ミッドソール全足長の枠",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "かかとの後ろ側に内蔵",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "",
+    "name": "中空構造(二層TPU)",
+    "where": "土踏まず。軽量化と土踏まずの圧力の逃がしが目的",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "bounse",
+    "name": "BOUNSE+",
+    "where": "ミッドソール(位置の記載なし)",
+    "src": "中国公式カタログのアイコン・国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-ayar033",
@@ -6696,7 +6999,7 @@
   "audience": "一般(ユニ・レディース)",
   "release": "",
   "upper": "合成皮革+化学繊維",
-  "midsole": "",
+  "midsole": "PHYLON+BOOM+TPU+カーボンファイバー(中国公式カタログの底材表記)",
   "sole": "ゴム+EVA+TPU",
   "origin": "中国",
   "jba": "日本バドミントン協会審査合格品(カタログ表示)",
@@ -6916,7 +7219,33 @@
     "url": "https://www.sunfast.jp/shopdetail/000000035600/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "",
+    "name": "LIGHT FORM(原文の表記)",
+    "where": "全足長。軽量化のための素材",
+    "src": "中国公式カタログ"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "かかと(後ろ側に充填)",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート+外側TPU",
+    "where": "土踏まず(内蔵)と足の外側",
+    "src": "中国公式カタログ・国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytr013",
@@ -7272,7 +7601,15 @@
     "url": "https://www.sunfast.jp/shopdetail/000000033256/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "carbonplate",
+    "name": "カーボンプレート",
+    "where": "かかとと中央部(説明は『ソール』。ミッドソールかは未確認)",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytr003",
@@ -8927,7 +9264,15 @@
     "url": "https://www.sunfast.jp/shopdetail/000000035598/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytt008",
@@ -9068,7 +9413,15 @@
     "url": "https://www.sunfast.jp/shopdetail/000000035597/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytt040",
@@ -9826,7 +10179,8 @@
   ],
   "notes": [
    "2026年カタログには掲載がなく、代理店通販に在庫が残っている商品です。",
-   "現行のAYAU007と同じ仕様と説明されています(AYAU007はカタログ上ローカット表記で、カット表記が食い違います)。"
+   "現行のAYAU007と同じ仕様と説明されています(AYAU007はカタログ上ローカット表記で、カット表記が食い違います)。",
+   "カーボンプレートとPEBAX支柱は、説明が『アウトソール内部』としているためミッドソール欄には入れていません。"
   ],
   "review": [
    {
@@ -10716,7 +11070,45 @@
     "url": "https://www.sunfast.jp/shopdetail/000000033283/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "ミッドソール部",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "",
+    "name": "かかとの安定化パーツ",
+    "where": "かかと(ミッドソール部に組み込み)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールの土踏まず側",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "cloud",
+    "name": "LI-NING CLOUD",
+    "where": "ミッドソール",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "bounse",
+    "name": "LI-NING BOUNSE+",
+    "where": "ミッドソール素材(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "lnboom",
+    "name": "LI-NING BOOM",
+    "where": "ミッドソール素材(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytj073",
@@ -12025,7 +12417,27 @@
     "url": "https://www.sunfast.jp/shopdetail/000000032394/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "carbonplate",
+    "name": "カーボンファイバープレート",
+    "where": "ミッドソール素材欄に記載",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "bounse",
+    "name": "LI-NING BOUNSE+",
+    "where": "ミッドソール素材(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "lnboom",
+    "name": "BOOM",
+    "where": "説明に『BOOMテクノロジー搭載』(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-ayzt005",
@@ -12237,7 +12649,21 @@
     "url": "https://www.sunfast.jp/shopdetail/000000033228/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "probar",
+    "name": "PROBAR LOC",
+    "where": "ミッドソールに埋め込み(土踏まずを保護)",
+    "src": "国内代理店の商品説明"
+   },
+   {
+    "id": "lightfoam",
+    "name": "LIGHT FOAM",
+    "where": "ミッドソール用の軽量発泡材(位置の記載なし)",
+    "src": "国内代理店の商品説明"
+   }
+  ]
  },
  {
   "id": "l-aytt010",
@@ -12586,6 +13012,14 @@
     "url": "https://www.sunfast.jp/shopdetail/000000037624/"
    }
   ],
-  "checked": "2026-12-17"
+  "checked": "2026-12-17",
+  "midsole_parts": [
+   {
+    "id": "",
+    "name": "ミッドソールの側壁を高くした設計",
+    "where": "ミッドソール全周(靴底の安定性向上)",
+    "src": "中国公式カタログ"
+   }
+  ]
  }
 ]

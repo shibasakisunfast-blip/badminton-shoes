@@ -219,3 +219,9 @@ footer { text-align: center; color: var(--text-muted); font-size: 0.78rem; paddi
   .guide-row { grid-template-columns: 1fr; gap: 2px; }
   .matrix-table tr > :first-child { width: 26%; }
 }
+
+.ms-parts { list-style: none; margin: 6px 0 0; padding: 0; }
+.ms-parts li { padding: 5px 0 5px 8px; border-left: 3px solid var(--border); margin-bottom: 5px; font-size: 0.82rem; line-height: 1.5; }
+.ms-parts b { display: block; }
+.ms-where { display: block; }
+.ms-src { display: block; color: var(--text-muted); font-size: 0.74rem; }
