@@ -122,7 +122,9 @@ main { max-width: 1000px; margin: 0 auto; padding: 0 12px 40px; display: flex; f
 .shoe-card.lining { border-left-color: var(--brand-lining); color: var(--text); }
 .shoe-card:hover { border-top-color: var(--accent); border-right-color: var(--accent); border-bottom-color: var(--accent); box-shadow: var(--shadow); }
 .card-model { font-weight: 600; font-size: 0.95rem; line-height: 1.4; }
-.card-price { font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.card-price { font-size: 1.05rem; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; gap: 1px; }
+.card-price .pl { font-size: .92rem; }
+.card-price .pl i { font-style: normal; font-size: .72rem; color: #667; display: inline-block; min-width: 4.6em; }
 .card-review { font-size: 0.75rem; color: var(--text-muted); }
 
 .tag-row { display: flex; flex-wrap: wrap; gap: 5px; }

@@ -54,6 +54,22 @@ function priceText(s) {
   return yen(p) + (isReferencePrice(s) ? "*" : "");
 }
 
+// Li-Ning: Funport price (list price or Funport shop price) and SUNFAST price are shown side by side
+const isSunfastOnly = v => v.price_type.startsWith("SUNFAST");
+const funportPrice = v => (v.price == null || isSunfastOnly(v) ? null : v.price);
+function sunfastText(v) {
+  if (v.price_sunfast == null) return null;
+  return v.price_sunfast_max ? `${yen(v.price_sunfast_min)}〜${yen(v.price_sunfast_max)}` : yen(v.price_sunfast);
+}
+function priceLinesHtml(s) {
+  const v = mainVariant(s);
+  if (s.brand !== "Li-Ning") return priceText(s);
+  const fp = funportPrice(v), sf = sunfastText(v);
+  const fpStar = fp != null && !v.price_type.startsWith("定価") ? "*" : "";
+  return `<span class="pl"><i>Funport</i>${fp != null ? yen(fp) + fpStar : '<span class="muted">掲載なし</span>'}</span>` +
+    `<span class="pl"><i>SUNFAST</i>${sf ?? '<span class="muted">掲載なし</span>'}</span>`;
+}
+
 function targetsOf(s) {
   if (s.audience.startsWith("ジュニア")) return ["junior"];
   const t = [];
@@ -144,7 +160,7 @@ function cardHtml(s) {
   const cuts = cutsOf(s).filter(c => c !== "公表なし").map(c => `<span class="tag plain">${esc(c)}</span>`).join("");
   return `<button type="button" class="shoe-card ${BRAND_CLASS[s.brand]}" data-id="${esc(s.id)}">
     <span class="card-model">${esc(s.model)}</span>
-    <span class="card-price">${priceText(s)}</span>
+    <span class="card-price">${priceLinesHtml(s)}</span>
     <span class="tag-row">${widths}${cuts}${statusTag(s)}</span>
     <span class="card-review">${s.review.length ? "💬 レビューあり" : "レビュー未発見"}</span>
   </button>`;
@@ -253,7 +269,22 @@ function renderMidsole() {
 }
 
 /* ---------- detail ---------- */
-function variantHtml(v) {
+function priceRowsHtml(v, price, brand, first) {
+  if (brand !== "Li-Ning") return `<dt>価格</dt><dd>${price} <span class="muted small">${esc(v.price_type)}</span></dd>`;
+  const fp = funportPrice(v);
+  const fpRow = fp != null
+    ? `<dt>Funport</dt><dd>${yen(fp)} <span class="muted small">${esc(v.price_type)}</span></dd>`
+    : `<dt>Funport</dt><dd><span class="muted">掲載なし(カタログ・通販カテゴリーに見当たりませんでした)</span></dd>`;
+  if (!first && v.price_sunfast == null) return fpRow;
+  const sf = sunfastText(v) ?? '<span class="muted">掲載なし(カテゴリーページに見当たりませんでした)</span>';
+  const diff = fp != null && v.price_sunfast != null && !v.price_sunfast_max
+    ? ` <span class="muted small">(Funportより${v.price_sunfast === fp ? "同額" : yen(Math.abs(fp - v.price_sunfast)) + (v.price_sunfast < fp ? "安い" : "高い")})</span>` : "";
+  const msrp = v.sunfast_msrp ? `<div class="muted small">SUNFASTが表示するメーカー希望小売価格: ${yen(v.sunfast_msrp)}(税込かは表示なし)</div>` : "";
+  const multi = v.price_sunfast_max ? `<div class="muted small">色違いの別ページで価格が異なります(限定色など)。上のリンク先が通常色のページです。</div>` : "";
+  return fpRow + `<dt>SUNFAST</dt><dd>${sf}${diff} ${v.sunfast_url ? `<span class="muted small">販売価格(税込)</span> ${link(v.sunfast_url, "SUNFASTのページ")}` : ""}${msrp}${multi}</dd>`;
+}
+
+function variantHtml(v, brand, first) {
   const price = v.price == null ? "未確認" : yen(v.price) + (v.price_original ? ` <s class="muted">${yen(v.price_original)}</s>` : "");
   return `<div class="variant">
     <div class="variant-head">${link(v.url, v.code)}
@@ -261,7 +292,7 @@ function variantHtml(v) {
       <span class="tag plain">${esc(v.cut === "公表なし" ? "カット公表なし" : v.cut)}</span>
       ${v.label ? `<span class="tag warn">${esc(v.label)}</span>` : ""}</div>
     <dl>
-      <dt>価格</dt><dd>${price} <span class="muted small">${esc(v.price_type)}</span></dd>
+      ${priceRowsHtml(v, price, brand, first)}
       <dt>サイズ</dt><dd>${esc(v.sizes)}</dd>
       <dt>重量</dt><dd>${v.weight ? esc(v.weight) : '<span class="muted">公表なし</span>'}</dd>
       <dt>カラー</dt><dd>${v.colors.map(esc).join("、") || '<span class="muted">未確認</span>'}</dd>
@@ -374,7 +405,7 @@ function openDetail(id) {
     <div class="tag-row">${statusTag(s)}</div>
 
     <h4>バリエーションと価格</h4>
-    ${s.variants.map(variantHtml).join("")}
+    ${s.variants.map((v, i) => variantHtml(v, s.brand, i === 0)).join("")}
 
     <h4>素材・仕様</h4>
     <table class="spec-table">${specs}</table>

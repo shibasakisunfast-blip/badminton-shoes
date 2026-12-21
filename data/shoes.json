@@ -3585,7 +3585,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001300",
-    "note": ""
+    "note": "",
+    "price_sunfast": 17600,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033224/"
    }
   ],
   "notes": [
@@ -3842,7 +3844,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001711",
-    "note": ""
+    "note": "",
+    "price_sunfast": 11440,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000036187/"
    }
   ],
   "notes": [
@@ -4096,7 +4100,9 @@
     "price_type": "オープン価格(代理店通販の販売価格・税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001664",
-    "note": ""
+    "note": "",
+    "price_sunfast": 17050,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035867/"
    }
   ],
   "notes": [
@@ -4360,7 +4366,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001709",
-    "note": ""
+    "note": "",
+    "price_sunfast": 8800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000036185/"
    }
   ],
   "notes": [
@@ -4591,7 +4599,10 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001713",
-    "note": ""
+    "note": "",
+    "price_sunfast": 15840,
+    "sunfast_msrp": 19800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000036189/"
    }
   ],
   "notes": [
@@ -4875,7 +4886,9 @@
     "price_type": "オープン価格(代理店通販の販売価格・税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001830",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14300,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000037622/"
    }
   ],
   "notes": [
@@ -5163,7 +5176,9 @@
     "price_type": "オープン価格(代理店通販の販売価格・税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001906",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000037773/"
    }
   ],
   "notes": [
@@ -5425,7 +5440,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001495",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14080,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035029/"
    }
   ],
   "notes": [
@@ -5677,7 +5694,9 @@
     "price_type": "オープン価格(代理店通販の販売価格・税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001493",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035027/"
    }
   ],
   "notes": [
@@ -5910,7 +5929,9 @@
     "price_type": "オープン価格(代理店通販の販売価格・税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001476",
-    "note": ""
+    "note": "",
+    "price_sunfast": 17600,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000034907/"
    }
   ],
   "notes": [
@@ -6171,7 +6192,11 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001494",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14080,
+    "price_sunfast_min": 14080,
+    "price_sunfast_max": 18150,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035028/"
    },
    {
     "code": "AYAU003-7",
@@ -6537,7 +6562,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001622",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14520,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035599/"
    }
   ],
   "notes": [
@@ -6794,7 +6821,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000907",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030942/"
    }
   ],
   "notes": [
@@ -7058,7 +7087,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001623",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035600/"
    }
   ],
   "notes": [
@@ -7309,7 +7340,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001009",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7920,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030950/"
    }
   ],
   "notes": [
@@ -7439,7 +7472,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000900",
-    "note": ""
+    "note": "",
+    "price_sunfast": 9680,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000029308/"
    }
   ],
   "notes": [
@@ -7672,7 +7707,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001007",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7920,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000029102/"
    }
   ],
   "notes": [
@@ -7880,7 +7917,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000895",
-    "note": ""
+    "note": "",
+    "price_sunfast": 9240,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000018812/"
    }
   ],
   "notes": [
@@ -8070,7 +8109,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001033",
-    "note": ""
+    "note": "",
+    "price_sunfast": 8800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000027472/"
    }
   ],
   "notes": [
@@ -8137,7 +8178,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000905",
-    "note": ""
+    "note": "",
+    "price_sunfast": 11440,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000029099/"
    }
   ],
   "notes": [
@@ -8342,7 +8385,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001027",
-    "note": ""
+    "note": "",
+    "price_sunfast": 8910,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000014673/"
    }
   ],
   "notes": [
@@ -8547,7 +8592,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000906",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14960,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000029100/"
    }
   ],
   "notes": [
@@ -8767,7 +8814,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000991",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7128,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000014667/"
    }
   ],
   "notes": [
@@ -8834,7 +8883,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001034",
-    "note": ""
+    "note": "",
+    "price_sunfast": 11440,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000027473/"
    }
   ],
   "notes": [
@@ -9041,7 +9092,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001026",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7260,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000018815/"
    }
   ],
   "notes": [
@@ -9108,7 +9161,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001001",
-    "note": ""
+    "note": "",
+    "price_sunfast": 6270,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000018814/"
    }
   ],
   "notes": [
@@ -9178,7 +9233,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001008",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7040,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030949/"
    }
   ],
   "notes": [
@@ -9258,7 +9315,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001621",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7920,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035598/"
    }
   ],
   "notes": [
@@ -9336,7 +9395,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001302",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7480,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033226/"
    }
   ],
   "notes": [
@@ -9407,7 +9468,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001620",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7040,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000035597/"
    }
   ],
   "notes": [
@@ -9487,7 +9550,9 @@
     "price_type": "定価(税込)",
     "weight": "",
     "url": "https://funport.co.jp/pdf/funport2026.pdf",
-    "note": ""
+    "note": "",
+    "price_sunfast": 10560,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000036266/"
    }
   ],
   "notes": [
@@ -9547,7 +9612,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000894",
-    "note": ""
+    "note": "",
+    "price_sunfast": 9570,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000018811/"
    }
   ],
   "notes": [
@@ -9740,7 +9807,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000901",
-    "note": ""
+    "note": "",
+    "price_sunfast": 15400,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000021830/"
    }
   ],
   "notes": [
@@ -9944,7 +10013,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000908",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030943/"
    }
   ],
   "notes": [
@@ -10204,7 +10275,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "334g(26.5cm片足、代理店表示)",
     "url": "https://order.funport.co.jp/view/item/000000000909",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000032185/"
    }
   ],
   "notes": [
@@ -10433,7 +10506,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001250",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000032401/"
    }
   ],
   "notes": [
@@ -10687,7 +10762,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000911",
-    "note": ""
+    "note": "",
+    "price_sunfast": 12320,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030945/"
    }
   ],
   "notes": [
@@ -10913,7 +10990,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001359",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033283/"
    }
   ],
   "notes": [
@@ -11179,7 +11258,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000982",
-    "note": ""
+    "note": "",
+    "price_sunfast": 4400,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000013706/"
    }
   ],
   "notes": [
@@ -11244,7 +11325,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000996",
-    "note": ""
+    "note": "",
+    "price_sunfast": 4950,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000014670/"
    }
   ],
   "notes": [
@@ -11309,7 +11392,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000998",
-    "note": ""
+    "note": "",
+    "price_sunfast": 6600,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000014672/"
    }
   ],
   "notes": [
@@ -11374,7 +11459,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001000",
-    "note": ""
+    "note": "",
+    "price_sunfast": 6270,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000018813/"
    }
   ],
   "notes": [
@@ -11500,7 +11587,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001005",
-    "note": ""
+    "note": "",
+    "price_sunfast": 9240,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000021832/"
    }
   ],
   "notes": [
@@ -11711,7 +11800,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001006",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7480,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000027470/"
    }
   ],
   "notes": [
@@ -11836,7 +11927,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001028",
-    "note": ""
+    "note": "",
+    "price_sunfast": 10560,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000019909/"
    }
   ],
   "notes": [
@@ -11901,7 +11994,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001029",
-    "note": ""
+    "note": "",
+    "price_sunfast": 13200,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000021835/"
    }
   ],
   "notes": [
@@ -12087,7 +12182,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001032",
-    "note": ""
+    "note": "",
+    "price_sunfast": 8800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000027471/"
    }
   ],
   "notes": [
@@ -12155,7 +12252,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001240",
-    "note": ""
+    "note": "",
+    "price_sunfast": 10560,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000032394/"
    }
   ],
   "notes": [
@@ -12404,7 +12503,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001304",
-    "note": ""
+    "note": "",
+    "price_sunfast": 10560,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033228/"
    }
   ],
   "notes": [
@@ -12625,7 +12726,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001303",
-    "note": ""
+    "note": "",
+    "price_sunfast": 6160,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033227/"
    }
   ],
   "notes": [
@@ -12760,7 +12863,10 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001828",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7040,
+    "sunfast_msrp": 8800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033225/"
    }
   ],
   "notes": [
@@ -12987,7 +13093,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000995",
-    "note": ""
+    "note": "",
+    "price_sunfast": 6930,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000013719/"
    }
   ],
   "notes": [
@@ -13053,7 +13161,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000986",
-    "note": ""
+    "note": "",
+    "price_sunfast": 4840,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000002764/"
    }
   ],
   "notes": [
@@ -13119,7 +13229,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000891",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7260,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000013715/"
    }
   ],
   "notes": [
@@ -13195,7 +13307,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000888",
-    "note": ""
+    "note": "",
+    "price_sunfast": 11880,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000016284/"
    }
   ],
   "notes": [
@@ -13273,7 +13387,9 @@
     "price_type": "代理店通販の販売価格(税込)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000887",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7700,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030678/"
    }
   ],
   "notes": [
@@ -13341,7 +13457,10 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001409",
-    "note": ""
+    "note": "",
+    "price_sunfast": 11440,
+    "sunfast_msrp": 14300,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033861/"
    }
   ],
   "notes": [
@@ -13417,7 +13536,9 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001239",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7920,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000032393/"
    }
   ],
   "notes": [
@@ -13484,7 +13605,9 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001010",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7920,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030951/"
    }
   ],
   "notes": [
@@ -13551,7 +13674,9 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000910",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14960,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000030944/"
    }
   ],
   "notes": [
@@ -13618,7 +13743,9 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000904",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14080,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000028036/"
    }
   ],
   "notes": [
@@ -13684,7 +13811,9 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000001030",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14080,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000021836/"
    }
   ],
   "notes": [
@@ -13877,7 +14006,10 @@
     "price_type": "代理店通販ページに表示された価格(税込。在庫なし)",
     "weight": "",
     "url": "https://order.funport.co.jp/view/item/000000000983",
-    "note": ""
+    "note": "",
+    "price_sunfast": 3960,
+    "sunfast_msrp": 9900,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000001958/"
    }
   ],
   "notes": [
@@ -13946,7 +14078,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000019903/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 15840,
+    "sunfast_msrp": 19800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000019903/"
    }
   ],
   "notes": [
@@ -14010,7 +14145,9 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000021831/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 16500,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000021831/"
    }
   ],
   "notes": [
@@ -14080,7 +14217,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "約260g(26.5cm、販売店の参考値)",
     "url": "https://www.sunfast.jp/shopdetail/000000033859/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 14960,
+    "sunfast_msrp": 18700,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033859/"
    }
   ],
   "notes": [
@@ -14173,7 +14313,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000028465/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 4400,
+    "sunfast_msrp": 11000,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000028465/"
    }
   ],
   "notes": [
@@ -14235,7 +14378,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000013781/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 3740,
+    "sunfast_msrp": 9350,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000013781/"
    }
   ],
   "notes": [
@@ -14299,7 +14445,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000033747/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 5280,
+    "sunfast_msrp": 8800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000033747/"
    }
   ],
   "notes": [
@@ -14363,7 +14512,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000014669/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7590,
+    "sunfast_msrp": 12650,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000014669/"
    }
   ],
   "notes": [
@@ -14427,7 +14579,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000019906/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 11440,
+    "sunfast_msrp": 14300,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000019906/"
    }
   ],
   "notes": [
@@ -14491,7 +14646,10 @@
     "price_type": "SUNFAST販売価格(税込)",
     "weight": "",
     "url": "https://www.sunfast.jp/shopdetail/000000032392/",
-    "note": ""
+    "note": "",
+    "price_sunfast": 7040,
+    "sunfast_msrp": 8800,
+    "sunfast_url": "https://www.sunfast.jp/shopdetail/000000032392/"
    }
   ],
   "notes": [
