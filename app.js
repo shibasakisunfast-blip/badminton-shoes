@@ -82,6 +82,10 @@ function checked(key) {
   return [...document.querySelectorAll(`[data-panel="${key}"] input:checked`)].map(el => el.value);
 }
 
+// Li-Ning codes are AY + class letter + year letter + 3 digits; models newer than M are always listed
+const yearLetter = s => { const m = /^AY[A-Z]([A-Z])\d{3}/.exec(s.variants[0].code); return m ? m[1] : ""; };
+const isNewerThanM = s => yearLetter(s) > "M";
+
 function getFiltered() {
   const q = $("search-input").value.trim().toLowerCase();
   const brands = checked("brand"), widths = checked("width"), prices = checked("price");
@@ -90,7 +94,7 @@ function getFiltered() {
   const showOld = $("show-old").checked;
   return SHOES.filter(s => {
     // a text search also finds old-stock models, so a searched code is never silently missing
-    if (!showOld && !q && OLD_STATUS.includes(s.status)) return false;
+    if (!showOld && !q && OLD_STATUS.includes(s.status) && !isNewerThanM(s)) return false;
     if (brands.length && !brands.includes(s.brand)) return false;
     if (prices.length) {
       const p = mainPrice(s);
