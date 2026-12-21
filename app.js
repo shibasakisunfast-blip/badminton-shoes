@@ -1,7 +1,7 @@
 const BRANDS = ["Li-Ning", "Yonex"]; // display order
 const BRAND_NAME = { Yonex: "ヨネックス", "Li-Ning": "リーニン" };
 const BRAND_CLASS = { Yonex: "yonex", "Li-Ning": "lining" };
-const OLD_STATUS = ["在庫限り", "カタログ外(代理店在庫)", "在庫なし(代理店ページに掲載)"];
+const OLD_STATUS = ["在庫限り", "カタログ外(代理店在庫)", "在庫なし(通販ページに掲載)"];
 const PRICE_BANDS = [
   { key: "a", label: "〜9,999円", min: 0, max: 9999 },
   { key: "b", label: "10,000〜13,999円", min: 10000, max: 13999 },
