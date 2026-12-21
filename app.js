@@ -1,7 +1,7 @@
 const BRANDS = ["Li-Ning", "Yonex"]; // display order
 const BRAND_NAME = { Yonex: "ヨネックス", "Li-Ning": "リーニン" };
 const BRAND_CLASS = { Yonex: "yonex", "Li-Ning": "lining" };
-const OLD_STATUS = ["在庫限り", "カタログ外(代理店在庫)"];
+const OLD_STATUS = ["在庫限り", "カタログ外(代理店在庫)", "在庫なし(代理店ページに掲載)"];
 const PRICE_BANDS = [
   { key: "a", label: "〜9,999円", min: 0, max: 9999 },
   { key: "b", label: "10,000〜13,999円", min: 10000, max: 13999 },
@@ -61,7 +61,7 @@ function targetsOf(s) {
   else t.push("adult");
   if (s.variants.some(v => v.width === "ウィメン")) t.push("ladies");
   // AYAP009 is sold down to junior sizes
-  if (s.variants.some(v => v.size_min < 19)) t.push("junior");
+  if (s.variants.some(v => v.size_min != null && v.size_min < 19)) t.push("junior");
   return uniq(t);
 }
 
@@ -285,8 +285,9 @@ function diffHtml(s, other, why) {
   };
   const dial = x => (x.features.some(f => DIAL_FEATURES.includes(f)) ? "ダイヤル式" : "ひも・ベルトなど");
   const sizes = x => {
-    const lo = Math.min(...x.variants.map(v => v.size_min)), hi = Math.max(...x.variants.map(v => v.size_max));
-    return `${lo}〜${hi}cm`;
+    const mins = x.variants.map(v => v.size_min).filter(n => n != null), maxs = x.variants.map(v => v.size_max).filter(n => n != null);
+    if (!mins.length) return "未確認";
+    return `${Math.min(...mins)}〜${Math.max(...maxs)}cm`;
   };
   const weight = x => (mainVariant(x).weight ? esc(mainVariant(x).weight) : "公表なし");
   const w = x => esc(widthsOf(x).join("/"));
@@ -487,7 +488,7 @@ async function init() {
   // optional: the page still works without the comparison sheet
   MIDSOLE = await fetchJson("data/midsole.json").catch(err => { console.warn(err); return null; });
   const count = b => SHOES.filter(s => s.brand === b).length;
-  $("data-summary").textContent = `(全${SHOES.length}モデル: ${BRANDS.map(b => BRAND_NAME[b] + count(b)).join("・")}、${SHOES[0].checked}確認)`;
+  $("data-summary").textContent = `(全${SHOES.length}モデル: ${BRANDS.map(b => BRAND_NAME[b] + count(b)).join("・")}、${SHOES.map(x => x.checked).sort().pop()}確認)`;
   renderGuides();
   renderMidsole();
   renderList();
